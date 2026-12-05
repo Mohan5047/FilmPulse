@@ -259,6 +259,7 @@ export const initialMovies = [
     tagline: 'Nothing on Earth could come between them.',
     description: 'A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the luxurious, ill-fated R.M.S. Titanic.',
     release_year: 1997,
+    release_date: '1997-12-19',
     duration: 195,
     director: 'James Cameron',
     cast: ['Leonardo DiCaprio', 'Kate Winslet', 'Billy Zane', 'Kathy Bates'],
@@ -267,8 +268,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=2e-eXJ6HgkQ',
     avg_rating: 4.8,
-    total_reviews: 1,
-    created_at: '2024-01-14 00:00:00',
+    total_reviews: 2,
+    created_at: '1997-12-19 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -721,6 +722,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 24,
     created_at: '1999-11-08 18:15:00'
+  },
+  {
+    id: 123,
+    movie_id: 14,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Unforgettable romance wrapped in monumental disaster spectacle',
+    content: 'James Cameron builds breathtaking scale around Kate Winslet and Leonardo DiCaprio’s effortless chemistry and James Horner’s haunting strings.',
+    spoilers: 0,
+    likes_count: 41,
+    created_at: '1997-12-26 15:10:00'
+  },
+  {
+    id: 124,
+    movie_id: 14,
+    user_id: 4,
+    username: 'elena_rodriguez',
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+    rating: 4.6,
+    title: 'Relentless second-half tension with classic Hollywood heart',
+    content: 'Once the iceberg hits, the pacing and miniature effects create palpable dread alongside bittersweet sacrifice.',
+    spoilers: 0,
+    likes_count: 29,
+    created_at: '1998-01-12 20:00:00'
   },
   {
     id: 5,

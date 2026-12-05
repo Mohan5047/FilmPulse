@@ -227,6 +227,7 @@ const moviesData = [
     tagline: 'Nothing on Earth could come between them.',
     description: 'A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the luxurious, ill-fated R.M.S. Titanic.',
     release_year: 1997,
+    release_date: '1997-12-19',
     duration: 195,
     director: 'James Cameron',
     cast: 'Leonardo DiCaprio, Kate Winslet, Billy Zane, Kathy Bates, Bill Paxton',
@@ -577,6 +578,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 24,
     created_at: '1999-11-08 18:15:00'
+  },
+  {
+    movieIndex: 13, // Titanic
+    userIndex: 1,
+    rating: 5,
+    title: 'Unforgettable romance wrapped in monumental disaster spectacle',
+    content: 'James Cameron builds breathtaking scale around Kate Winslet and Leonardo DiCaprio’s effortless chemistry and James Horner’s haunting strings.',
+    spoilers: 0,
+    likes: 41,
+    created_at: '1997-12-26 15:10:00'
+  },
+  {
+    movieIndex: 13, // Titanic
+    userIndex: 3,
+    rating: 4.6,
+    title: 'Relentless second-half tension with classic Hollywood heart',
+    content: 'Once the iceberg hits, the pacing and miniature effects create palpable dread alongside bittersweet sacrifice.',
+    spoilers: 0,
+    likes: 29,
+    created_at: '1998-01-12 20:00:00'
   },
   {
     movieIndex: 14, // The Shawshank Redemption
