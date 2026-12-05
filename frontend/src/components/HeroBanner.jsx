@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Play, Star, Bookmark, Info, Clock } from 'lucide-react';
+import { Play, Star, Bookmark, Info, Clock, Calendar } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { watchlistAPI } from '../services/api';
+import { formatReleaseDate } from '../utils/releaseUtils';
 import TrailerModal from './TrailerModal';
 
 export default function HeroBanner({ movie }) {
@@ -75,7 +76,10 @@ export default function HeroBanner({ movie }) {
             <span className="text-slate-400 font-normal">({movie.total_reviews} reviews)</span>
           </div>
 
-          <span className="font-semibold">{movie.release_year}</span>
+          <span className="flex items-center gap-1.5 font-semibold">
+            <Calendar className="w-3.5 h-3.5 text-amber-400" />
+            {formatReleaseDate(movie.release_date, movie.release_year)}
+          </span>
           <span className="text-slate-500">•</span>
           <span className="flex items-center gap-1">
             <Clock className="w-3.5 h-3.5 text-slate-400" /> {movie.duration} min

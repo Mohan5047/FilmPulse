@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Star, Bookmark, Clock, MessageSquare } from 'lucide-react';
+import { Star, Bookmark, Clock, MessageSquare, Calendar } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { watchlistAPI } from '../services/api';
+import { formatReleaseDate, isMovieReleased } from '../utils/releaseUtils';
 
 export default function MovieCard({ movie, onWatchlistChange }) {
   const { user } = useAuth();
@@ -59,10 +60,17 @@ export default function MovieCard({ movie, onWatchlistChange }) {
 
         {/* Top Badges */}
         <div className="absolute top-3 inset-x-3 flex items-center justify-between pointer-events-none">
-          {/* Rating Badge */}
-          <div className="flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/10 text-amber-400 font-bold text-xs shadow-lg">
-            <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
-            <span>{movie.avg_rating > 0 ? Number(movie.avg_rating).toFixed(1) : 'NR'}</span>
+          <div className="flex items-center gap-1.5">
+            {/* Rating Badge */}
+            <div className="flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/10 text-amber-400 font-bold text-xs shadow-lg">
+              <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
+              <span>{movie.avg_rating > 0 ? Number(movie.avg_rating).toFixed(1) : 'NR'}</span>
+            </div>
+            {!isMovieReleased(movie) && (
+              <span className="px-2 py-0.5 rounded-full bg-sky-500/85 text-white font-bold text-[10px] uppercase tracking-wider shadow-lg">
+                Upcoming
+              </span>
+            )}
           </div>
 
           {/* Watchlist Bookmark Button */}
@@ -83,8 +91,9 @@ export default function MovieCard({ movie, onWatchlistChange }) {
 
         {/* Bottom meta badge on image */}
         <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs text-slate-300">
-          <span className="font-semibold text-white/90 bg-black/60 px-2 py-0.5 rounded-md backdrop-blur-sm">
-            {movie.release_year}
+          <span className="flex items-center gap-1 font-semibold text-white/90 bg-black/60 px-2 py-0.5 rounded-md backdrop-blur-sm">
+            <Calendar className="w-3 h-3 text-amber-400" />
+            {formatReleaseDate(movie.release_date, movie.release_year)}
           </span>
           {movie.duration && (
             <span className="flex items-center gap-1 bg-black/60 px-2 py-0.5 rounded-md backdrop-blur-sm text-slate-300">

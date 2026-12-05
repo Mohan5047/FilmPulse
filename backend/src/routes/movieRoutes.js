@@ -10,6 +10,7 @@ router.get('/genres', movieController.getGenres);
 router.get('/previous', optionalAuth, movieController.getPreviousMovies);
 router.get('/:id', optionalAuth, movieController.getMovieById);
 router.post('/', authenticate, movieController.createMovie);
+router.put('/:id', authenticate, movieController.updateMovie);
 
 // Nested reviews endpoints for a movie
 router.get('/:movieId/reviews', optionalAuth, reviewController.getMovieReviews);

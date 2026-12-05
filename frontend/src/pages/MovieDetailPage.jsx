@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { 
-  Star, Clock, Calendar, User, Film, Play, Bookmark, 
+  Star, Clock, Calendar, CalendarCheck, CalendarClock, User, Film, Play, Bookmark, 
   ArrowLeft, Edit3, MessageSquare, Loader2, Sparkles 
 } from 'lucide-react';
 import { moviesAPI, reviewsAPI, watchlistAPI } from '../services/api';
@@ -10,6 +10,8 @@ import StarRating from '../components/StarRating';
 import ReviewForm from '../components/ReviewForm';
 import ReviewList from '../components/ReviewList';
 import TrailerModal from '../components/TrailerModal';
+import AddMovieModal from '../components/AddMovieModal';
+import { formatReleaseDate, isMovieReleased } from '../utils/releaseUtils';
 
 export default function MovieDetailPage() {
   const { id } = useParams();
@@ -26,6 +28,7 @@ export default function MovieDetailPage() {
   // Review form states
   const [isFormOpen, setIsFormOpen] = useState(false);
   const [editingReview, setEditingReview] = useState(null);
+  const [isEditMovieOpen, setIsEditMovieOpen] = useState(false);
 
   useEffect(() => {
     async function loadMovieAndReviews() {
@@ -119,6 +122,27 @@ export default function MovieDetailPage() {
     }
   };
 
+  const handleMovieUpdated = async (updatedMovie) => {
+    setMovie(prev => ({
+      ...prev,
+      ...updatedMovie
+    }));
+    try {
+      const [movieRes, reviewsRes] = await Promise.all([
+        moviesAPI.getById(id),
+        reviewsAPI.getByMovieId(id)
+      ]);
+      if (movieRes.data.success) {
+        setMovie(movieRes.data.data);
+      }
+      if (reviewsRes.data.success) {
+        setReviews(reviewsRes.data.data);
+      }
+    } catch (err) {
+      console.error('Failed to refresh movie after update:', err);
+    }
+  };
+
   if (loading) {
     return (
       <div className="min-h-[70vh] flex items-center justify-center">
@@ -142,6 +166,8 @@ export default function MovieDetailPage() {
   // Calculate rating percentage distribution
   const totalReviewCount = movie.total_reviews || 0;
   const dist = movie.ratingDistribution || { 5: 0, 4: 0, 3: 0, 2: 0, 1: 0 };
+  const released = isMovieReleased(movie);
+  const formattedRelease = formatReleaseDate(movie.release_date, movie.release_year);
 
   return (
     <div className="pb-20">
@@ -216,7 +242,15 @@ export default function MovieDetailPage() {
               {/* Metadata row */}
               <div className="flex flex-wrap items-center justify-center md:justify-start gap-4 sm:gap-6 text-xs sm:text-sm text-slate-300">
                 <span className="flex items-center gap-1.5 font-semibold text-white">
-                  <Calendar className="w-4 h-4 text-amber-400" /> {movie.release_year}
+                  <Calendar className="w-4 h-4 text-amber-400" /> {formattedRelease}
+                </span>
+                <span className={`inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${
+                  released
+                    ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
+                    : 'bg-sky-500/15 text-sky-300 border-sky-500/30'
+                }`}>
+                  {released ? <CalendarCheck className="w-3.5 h-3.5" /> : <CalendarClock className="w-3.5 h-3.5" />}
+                  {released ? 'Released' : 'Upcoming'}
                 </span>
                 <span className="text-slate-600">•</span>
                 <span className="flex items-center gap-1.5">
@@ -253,6 +287,7 @@ export default function MovieDetailPage() {
                 </button>
 
                 <button
+                  disabled={!released}
                   onClick={() => {
                     if (!user) {
                       navigate('/login');
@@ -261,10 +296,33 @@ export default function MovieDetailPage() {
                     setIsFormOpen(true);
                     setEditingReview(movie.userReview || null);
                   }}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm bg-white/5 hover:bg-white/10 text-white border border-white/10 transition"
+                  title={!released ? `Reviews unlock on ${formattedRelease}` : ''}
+                  className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm border transition ${
+                    released
+                      ? 'bg-white/5 hover:bg-white/10 text-white border-white/10'
+                      : 'bg-slate-900/50 text-slate-500 border-white/5 cursor-not-allowed'
+                  }`}
                 >
                   <Edit3 className="w-4 h-4 text-amber-400" />
-                  <span>{movie.userReview ? 'Edit Your Review' : 'Write a Review'}</span>
+                  <span>
+                    {!released
+                      ? `Reviews Open ${formattedRelease}`
+                      : (movie.userReview ? 'Edit Your Review' : 'Write a Review')}
+                  </span>
+                </button>
+
+                <button
+                  onClick={() => {
+                    if (!user) {
+                      navigate('/login');
+                      return;
+                    }
+                    setIsEditMovieOpen(true);
+                  }}
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 border border-amber-500/25 transition"
+                >
+                  <Calendar className="w-4 h-4" />
+                  <span>Update Movie & Date</span>
                 </button>
               </div>
 
@@ -305,7 +363,7 @@ export default function MovieDetailPage() {
                   </h2>
                 </div>
 
-                {!isFormOpen && (
+                {!isFormOpen && released && (
                   <button
                     onClick={() => {
                       if (!user) {
@@ -322,6 +380,18 @@ export default function MovieDetailPage() {
                   </button>
                 )}
               </div>
+
+              {!released && (
+                <div className="p-4 rounded-xl bg-sky-500/10 border border-sky-500/25 text-sky-300 text-sm flex items-center gap-3">
+                  <CalendarClock className="w-5 h-5 shrink-0" />
+                  <div>
+                    <p className="font-semibold">Awaiting Theatrical Release ({formattedRelease})</p>
+                    <p className="text-xs text-sky-200/80 mt-0.5">
+                      Community reviews and star ratings open automatically after the release date. You can also update the release date above.
+                    </p>
+                  </div>
+                </div>
+              )}
 
               {/* Review Form Drawer / Modal */}
               {isFormOpen && (
@@ -396,7 +466,7 @@ export default function MovieDetailPage() {
               </div>
 
               {/* User Review Callout if not reviewed yet */}
-              {!movie.userReview && (
+              {!movie.userReview && released && (
                 <div className="p-4 rounded-xl bg-amber-500/5 border border-amber-500/20 text-center">
                   <Sparkles className="w-6 h-6 mx-auto text-amber-400 mb-1.5" />
                   <p className="text-sm font-semibold text-white">Have you seen this film?</p>
@@ -429,6 +499,14 @@ export default function MovieDetailPage() {
         onClose={() => setTrailerOpen(false)}
         trailerUrl={movie.trailer_url}
         movieTitle={movie.title}
+      />
+
+      {/* Update Movie & Release Date Modal */}
+      <AddMovieModal
+        isOpen={isEditMovieOpen}
+        onClose={() => setIsEditMovieOpen(false)}
+        existingMovie={movie}
+        onMovieUpdated={handleMovieUpdated}
       />
     </div>
   );

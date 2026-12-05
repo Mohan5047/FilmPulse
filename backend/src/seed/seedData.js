@@ -449,17 +449,19 @@ async function seed() {
   const movieIds = [];
   const insertMovie = db.prepare(`
     INSERT INTO movies (
-      title, tagline, description, release_year, duration,
-      director, cast, genres, poster_url, backdrop_url, trailer_url
-    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      title, tagline, description, release_year, release_date, duration,
+      director, cast, genres, poster_url, backdrop_url, trailer_url, updated_at
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
   `);
 
   for (const movie of moviesData) {
+    const releaseDate = movie.release_date || `${movie.release_year}-01-01`;
     const res = insertMovie.run(
       movie.title,
       movie.tagline,
       movie.description,
       movie.release_year,
+      releaseDate,
       movie.duration,
       movie.director,
       movie.cast,
@@ -475,8 +477,8 @@ async function seed() {
   console.log('Inserting sample reviews & calculating ratings...');
   const insertReview = db.prepare(`
     INSERT INTO reviews (
-      movie_id, user_id, rating, title, content, contains_spoilers, likes_count
-    ) VALUES (?, ?, ?, ?, ?, ?, ?)
+      movie_id, user_id, rating, title, content, contains_spoilers, likes_count, created_at, updated_at
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, COALESCE(?, CURRENT_TIMESTAMP), COALESCE(?, CURRENT_TIMESTAMP))
   `);
 
   for (const review of sampleReviews) {
@@ -490,7 +492,9 @@ async function seed() {
         review.title,
         review.content,
         review.spoilers,
-        review.likes
+        review.likes,
+        review.created_at || null,
+        review.updated_at || review.created_at || null
       );
     }
   }

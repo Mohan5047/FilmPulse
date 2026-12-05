@@ -90,6 +90,7 @@ async function initializeDatabase() {
       tagline TEXT,
       description TEXT NOT NULL,
       release_year INTEGER NOT NULL,
+      release_date TEXT,
       duration INTEGER NOT NULL,
       director TEXT NOT NULL,
       cast TEXT NOT NULL,
@@ -99,7 +100,8 @@ async function initializeDatabase() {
       trailer_url TEXT,
       avg_rating REAL DEFAULT 0,
       total_reviews INTEGER DEFAULT 0,
-      created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+      created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+      updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
     );
 
     CREATE TABLE IF NOT EXISTS reviews (
@@ -139,8 +141,35 @@ async function initializeDatabase() {
     );
   `);
 
+  // Safe column migrations for existing databases
+  const movieColsRes = rawDb.exec("PRAGMA table_info(movies)");
+  const existingCols = movieColsRes.length ? movieColsRes[0].values.map(col => col[1]) : [];
+  if (!existingCols.includes('release_date')) {
+    rawDb.exec("ALTER TABLE movies ADD COLUMN release_date TEXT;");
+    rawDb.exec("UPDATE movies SET release_date = printf('%04d-01-01', release_year) WHERE release_date IS NULL;");
+  }
+  if (!existingCols.includes('updated_at')) {
+    rawDb.exec("ALTER TABLE movies ADD COLUMN updated_at DATETIME;");
+    rawDb.exec("UPDATE movies SET updated_at = COALESCE(created_at, CURRENT_TIMESTAMP) WHERE updated_at IS NULL;");
+  }
+
   saveDb();
   return db;
+}
+
+function getTodayDateString() {
+  return new Date().toISOString().slice(0, 10);
+}
+
+function isMovieReleased(releaseDate, releaseYear) {
+  const today = getTodayDateString();
+  if (releaseDate && /^\d{4}-\d{2}-\d{2}$/.test(String(releaseDate).trim())) {
+    return String(releaseDate).trim() <= today;
+  }
+  if (releaseYear) {
+    return Number(releaseYear) <= new Date().getFullYear();
+  }
+  return true;
 }
 
 function updateMovieRating(movieId) {
@@ -156,7 +185,7 @@ function updateMovieRating(movieId) {
 
   db.prepare(`
     UPDATE movies 
-    SET avg_rating = ?, total_reviews = ?
+    SET avg_rating = ?, total_reviews = ?, updated_at = CURRENT_TIMESTAMP
     WHERE id = ?
   `).run(roundedAvg, stats.count, movieId);
 
@@ -166,5 +195,7 @@ function updateMovieRating(movieId) {
 module.exports = {
   db,
   initializeDatabase,
-  updateMovieRating
+  updateMovieRating,
+  isMovieReleased,
+  getTodayDateString
 };

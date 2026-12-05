@@ -1,4 +1,4 @@
-const { db, updateMovieRating } = require('../config/db');
+const { db, updateMovieRating, isMovieReleased } = require('../config/db');
 
 // GET /api/movies/:movieId/reviews
 function getMovieReviews(req, res) {
@@ -54,10 +54,17 @@ function createReview(req, res) {
       return res.status(400).json({ success: false, message: 'Review text is required.' });
     }
 
-    // Verify movie exists
-    const movie = db.prepare('SELECT id FROM movies WHERE id = ?').get(movieId);
+    // Verify movie exists and is already released
+    const movie = db.prepare('SELECT id, title, release_year, release_date FROM movies WHERE id = ?').get(movieId);
     if (!movie) {
       return res.status(404).json({ success: false, message: 'Movie not found.' });
+    }
+
+    if (!isMovieReleased(movie.release_date, movie.release_year)) {
+      return res.status(403).json({
+        success: false,
+        message: `Reviews and ratings open after the release date (${movie.release_date || movie.release_year}).`
+      });
     }
 
     // Check existing review

@@ -1,18 +1,40 @@
-import React, { useState } from 'react';
-import { X, Film, AlertTriangle, Plus, Loader2 } from 'lucide-react';
+import React, { useState, useEffect } from 'react';
+import { X, Film, AlertTriangle, Plus, Save, Loader2, CalendarCheck, CalendarClock } from 'lucide-react';
 import { moviesAPI } from '../services/api';
+import { getTodayDateString, normalizeReleaseDate } from '../utils/releaseUtils';
 
 const AVAILABLE_GENRES = [
-  'Action', 'Adventure', 'Animation', 'Biography', 'Comedy', 
-  'Crime', 'Drama', 'Fantasy', 'History', 'Horror', 
+  'Action', 'Adventure', 'Animation', 'Biography', 'Comedy',
+  'Crime', 'Drama', 'Fantasy', 'History', 'Horror',
   'Music', 'Mystery', 'Romance', 'Sci-Fi', 'Thriller', 'War'
 ];
 
-export default function AddMovieModal({ isOpen, onClose, onMovieAdded }) {
-  const [formData, setFormData] = useState({
+function buildInitialState(existingMovie) {
+  if (existingMovie) {
+    const releaseDate = normalizeReleaseDate(existingMovie);
+    return {
+      title: existingMovie.title || '',
+      tagline: existingMovie.tagline || '',
+      description: existingMovie.description || '',
+      release_date: releaseDate,
+      release_year: existingMovie.release_year || parseInt(releaseDate.slice(0, 4), 10),
+      duration: existingMovie.duration || 120,
+      director: existingMovie.director || '',
+      cast: Array.isArray(existingMovie.cast) ? existingMovie.cast.join(', ') : (existingMovie.cast || ''),
+      genres: Array.isArray(existingMovie.genres)
+        ? existingMovie.genres
+        : String(existingMovie.genres || '').split(',').map(g => g.trim()).filter(Boolean),
+      poster_url: existingMovie.poster_url || '',
+      backdrop_url: existingMovie.backdrop_url || '',
+      trailer_url: existingMovie.trailer_url || ''
+    };
+  }
+  const today = getTodayDateString();
+  return {
     title: '',
     tagline: '',
     description: '',
+    release_date: today,
     release_year: new Date().getFullYear(),
     duration: 120,
     director: '',
@@ -21,12 +43,36 @@ export default function AddMovieModal({ isOpen, onClose, onMovieAdded }) {
     poster_url: '',
     backdrop_url: '',
     trailer_url: ''
-  });
+  };
+}
 
+export default function AddMovieModal({ isOpen, onClose, onMovieAdded, existingMovie = null, onMovieUpdated }) {
+  const isEditMode = Boolean(existingMovie);
+  const [formData, setFormData] = useState(() => buildInitialState(existingMovie));
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
+  useEffect(() => {
+    if (isOpen) {
+      setFormData(buildInitialState(existingMovie));
+      setError(null);
+    }
+  }, [isOpen, existingMovie]);
+
   if (!isOpen) return null;
+
+  const isReleased = formData.release_date <= getTodayDateString();
+
+  const handleReleaseDateChange = (nextDate) => {
+    const parsedYear = /^\d{4}-\d{2}-\d{2}$/.test(nextDate)
+      ? parseInt(nextDate.slice(0, 4), 10)
+      : formData.release_year;
+    setFormData(prev => ({
+      ...prev,
+      release_date: nextDate,
+      release_year: parsedYear
+    }));
+  };
 
   const handleGenreToggle = (genre) => {
     setFormData(prev => {
@@ -59,14 +105,22 @@ export default function AddMovieModal({ isOpen, onClose, onMovieAdded }) {
         genres: formData.genres.join(', ')
       };
 
-      const res = await moviesAPI.create(payload);
-      if (res.data.success) {
-        onMovieAdded && onMovieAdded(res.data.data);
-        onClose();
+      if (isEditMode) {
+        const res = await moviesAPI.update(existingMovie.id, payload);
+        if (res.data.success) {
+          onMovieUpdated && onMovieUpdated(res.data.data);
+          onClose();
+        }
+      } else {
+        const res = await moviesAPI.create(payload);
+        if (res.data.success) {
+          onMovieAdded && onMovieAdded(res.data.data);
+          onClose();
+        }
       }
     } catch (err) {
-      console.error('Failed to create movie:', err);
-      setError(err.response?.data?.message || 'Failed to add movie. Make sure you are logged in.');
+      console.error('Failed to save movie:', err);
+      setError(err.response?.data?.message || 'Failed to save movie. Make sure you are logged in.');
     } finally {
       setLoading(false);
     }
@@ -75,9 +129,9 @@ export default function AddMovieModal({ isOpen, onClose, onMovieAdded }) {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto">
       {/* Backdrop */}
-      <div 
-        className="fixed inset-0 bg-black/80 backdrop-blur-sm transition-opacity" 
-        onClick={onClose} 
+      <div
+        className="fixed inset-0 bg-black/80 backdrop-blur-sm transition-opacity"
+        onClick={onClose}
       />
 
       {/* Modal Dialog */}
@@ -87,9 +141,14 @@ export default function AddMovieModal({ isOpen, onClose, onMovieAdded }) {
             <div className="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center border border-amber-500/30">
               <Film className="w-4 h-4" />
             </div>
-            <h3 className="text-xl font-bold font-display text-white">
-              Add New Movie
-            </h3>
+            <div>
+              <h3 className="text-xl font-bold font-display text-white">
+                {isEditMode ? 'Update Movie & Release Date' : 'Add New Movie'}
+              </h3>
+              <p className="text-xs text-slate-400">
+                Reviews unlock automatically once a movie reaches its release date.
+              </p>
+            </div>
           </div>
           <button
             onClick={onClose}
@@ -153,15 +212,13 @@ export default function AddMovieModal({ isOpen, onClose, onMovieAdded }) {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div>
               <label className="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5">
-                Release Year *
+                Release Date *
               </label>
               <input
-                type="number"
+                type="date"
                 required
-                min={1900}
-                max={2035}
-                value={formData.release_year}
-                onChange={e => setFormData({ ...formData, release_year: parseInt(e.target.value) || 2024 })}
+                value={formData.release_date}
+                onChange={e => handleReleaseDateChange(e.target.value)}
                 className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/80 text-white border border-slate-700 focus:border-amber-500 outline-none text-sm"
               />
             </div>
@@ -192,6 +249,25 @@ export default function AddMovieModal({ isOpen, onClose, onMovieAdded }) {
                 className="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/80 text-white border border-slate-700 focus:border-amber-500 outline-none text-sm"
               />
             </div>
+          </div>
+
+          {/* Release status indicator */}
+          <div className={`flex items-center gap-2 px-3.5 py-2.5 rounded-xl border text-xs font-semibold ${
+            isReleased
+              ? 'bg-emerald-500/10 border-emerald-500/25 text-emerald-300'
+              : 'bg-sky-500/10 border-sky-500/25 text-sky-300'
+          }`}>
+            {isReleased ? (
+              <>
+                <CalendarCheck className="w-4 h-4 shrink-0" />
+                <span>Released ({formData.release_date}) — Reviews & ratings are open and synced.</span>
+              </>
+            ) : (
+              <>
+                <CalendarClock className="w-4 h-4 shrink-0" />
+                <span>Upcoming ({formData.release_date}) — Reviews will unlock after this release date.</span>
+              </>
+            )}
           </div>
 
           <div>
@@ -289,11 +365,12 @@ export default function AddMovieModal({ isOpen, onClose, onMovieAdded }) {
             >
               {loading ? (
                 <>
-                  <Loader2 className="w-4 h-4 animate-spin" /> Adding...
+                  <Loader2 className="w-4 h-4 animate-spin" /> {isEditMode ? 'Updating...' : 'Adding...'}
                 </>
               ) : (
                 <>
-                  <Plus className="w-4 h-4" /> Save Movie
+                  {isEditMode ? <Save className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
+                  {isEditMode ? 'Update Movie' : 'Save Movie'}
                 </>
               )}
             </button>

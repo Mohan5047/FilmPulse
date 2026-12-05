@@ -1,4 +1,26 @@
-const { db } = require('../config/db');
+const { db, updateMovieRating, isMovieReleased } = require('../config/db');
+
+function normalizeReleaseDate(releaseDate, releaseYear) {
+  if (releaseDate && /^\d{4}-\d{2}-\d{2}$/.test(String(releaseDate).trim())) {
+    return String(releaseDate).trim();
+  }
+  const year = parseInt(releaseYear, 10) || new Date().getFullYear();
+  return `${year}-01-01`;
+}
+
+function formatMovieRecord(m) {
+  const releaseDate = normalizeReleaseDate(m.release_date, m.release_year);
+  const released = isMovieReleased(releaseDate, m.release_year);
+  return {
+    ...m,
+    release_date: releaseDate,
+    is_released: released,
+    release_status: released ? 'released' : 'upcoming',
+    is_in_watchlist: Boolean(m.is_in_watchlist),
+    genres: m.genres ? m.genres.split(',').map(g => g.trim()) : [],
+    cast: m.cast ? m.cast.split(',').map(c => c.trim()) : []
+  };
+}
 
 // GET /api/movies
 function getMovies(req, res) {
@@ -32,6 +54,10 @@ function getMovies(req, res) {
       whereClauses.push(`m.release_year BETWEEN 1990 AND 1999`);
     } else if (era === 'vintage' || era === 'classic') {
       whereClauses.push(`m.release_year < 1990`);
+    } else if (era === 'upcoming') {
+      whereClauses.push(`COALESCE(m.release_date, printf('%04d-01-01', m.release_year)) > date('now')`);
+    } else if (era === 'released') {
+      whereClauses.push(`COALESCE(m.release_date, printf('%04d-01-01', m.release_year)) <= date('now')`);
     }
 
     const whereSql = whereClauses.length > 0 ? `WHERE ${whereClauses.join(' AND ')}` : '';
@@ -40,9 +66,9 @@ function getMovies(req, res) {
     if (sort === 'most_reviewed') {
       orderSql = 'ORDER BY total_reviews DESC, avg_rating DESC';
     } else if (sort === 'newest') {
-      orderSql = 'ORDER BY release_year DESC, id DESC';
+      orderSql = `ORDER BY COALESCE(m.release_date, printf('%04d-01-01', m.release_year)) DESC, release_year DESC, id DESC`;
     } else if (sort === 'oldest') {
-      orderSql = 'ORDER BY release_year ASC';
+      orderSql = `ORDER BY COALESCE(m.release_date, printf('%04d-01-01', m.release_year)) ASC, release_year ASC`;
     } else if (sort === 'title_asc') {
       orderSql = 'ORDER BY title ASC';
     } else if (sort === 'highest_rated') {
@@ -68,13 +94,8 @@ function getMovies(req, res) {
 
     const movies = db.prepare(moviesQuery).all(...params, parseInt(limit), offset);
 
-    // Format genres and cast into arrays
-    const formatted = movies.map(m => ({
-      ...m,
-      is_in_watchlist: Boolean(m.is_in_watchlist),
-      genres: m.genres ? m.genres.split(',').map(g => g.trim()) : [],
-      cast: m.cast ? m.cast.split(',').map(c => c.trim()) : []
-    }));
+    // Format genres, cast, and release metadata
+    const formatted = movies.map(formatMovieRecord);
 
     return res.json({
       success: true,
@@ -134,10 +155,7 @@ function getMovieById(req, res) {
     }
 
     const formattedMovie = {
-      ...movie,
-      is_in_watchlist: Boolean(movie.is_in_watchlist),
-      genres: movie.genres ? movie.genres.split(',').map(g => g.trim()) : [],
-      cast: movie.cast ? movie.cast.split(',').map(c => c.trim()) : [],
+      ...formatMovieRecord(movie),
       ratingDistribution: distribution,
       userReview: userReview || null
     };
@@ -168,12 +186,7 @@ function getFeaturedMovie(req, res) {
 
     return res.json({
       success: true,
-      data: {
-        ...movie,
-        is_in_watchlist: Boolean(movie.is_in_watchlist),
-        genres: movie.genres ? movie.genres.split(',').map(g => g.trim()) : [],
-        cast: movie.cast ? movie.cast.split(',').map(c => c.trim()) : []
-      }
+      data: formatMovieRecord(movie)
     });
   } catch (error) {
     console.error('getFeaturedMovie error:', error);
@@ -218,6 +231,7 @@ function createMovie(req, res) {
       tagline,
       description,
       release_year,
+      release_date,
       duration,
       director,
       cast,
@@ -227,10 +241,15 @@ function createMovie(req, res) {
       trailer_url
     } = req.body;
 
-    if (!title || !description || !release_year || !director || !genres || !poster_url) {
+    const normalizedDate = release_date && /^\d{4}-\d{2}-\d{2}$/.test(String(release_date).trim())
+      ? String(release_date).trim()
+      : (release_year ? `${parseInt(release_year, 10)}-01-01` : '');
+    const parsedYear = normalizedDate ? parseInt(normalizedDate.slice(0, 4), 10) : parseInt(release_year, 10);
+
+    if (!title || !description || !parsedYear || !director || !genres || !poster_url) {
       return res.status(400).json({
         success: false,
-        message: 'Title, description, release year, director, genres, and poster image are required.'
+        message: 'Title, description, release date/year, director, genres, and poster image are required.'
       });
     }
 
@@ -239,14 +258,15 @@ function createMovie(req, res) {
 
     const result = db.prepare(`
       INSERT INTO movies (
-        title, tagline, description, release_year, duration, 
-        director, cast, genres, poster_url, backdrop_url, trailer_url
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        title, tagline, description, release_year, release_date, duration,
+        director, cast, genres, poster_url, backdrop_url, trailer_url, updated_at
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP)
     `).run(
       title,
       tagline || '',
       description,
-      parseInt(release_year),
+      parsedYear,
+      normalizedDate || `${parsedYear}-01-01`,
       parseInt(duration) || 120,
       director,
       castString,
@@ -261,15 +281,97 @@ function createMovie(req, res) {
     return res.status(201).json({
       success: true,
       message: 'Movie added successfully!',
-      data: {
-        ...newMovie,
-        genres: newMovie.genres.split(',').map(g => g.trim()),
-        cast: newMovie.cast.split(',').map(c => c.trim())
-      }
+      data: formatMovieRecord(newMovie)
     });
   } catch (error) {
     console.error('createMovie error:', error);
     return res.status(500).json({ success: false, message: 'Failed to create movie.' });
+  }
+}
+
+// PUT /api/movies/:id
+function updateMovie(req, res) {
+  try {
+    const { id } = req.params;
+    const existing = db.prepare('SELECT * FROM movies WHERE id = ?').get(id);
+    if (!existing) {
+      return res.status(404).json({ success: false, message: 'Movie not found.' });
+    }
+
+    const {
+      title,
+      tagline,
+      description,
+      release_year,
+      release_date,
+      duration,
+      director,
+      cast,
+      genres,
+      poster_url,
+      backdrop_url,
+      trailer_url
+    } = req.body;
+
+    const nextDate = release_date !== undefined
+      ? normalizeReleaseDate(release_date, release_year || existing.release_year)
+      : normalizeReleaseDate(existing.release_date, release_year || existing.release_year);
+    const nextYear = release_date
+      ? parseInt(nextDate.slice(0, 4), 10)
+      : (release_year ? parseInt(release_year, 10) : existing.release_year);
+
+    const castString = cast !== undefined
+      ? (Array.isArray(cast) ? cast.join(', ') : String(cast))
+      : existing.cast;
+    const genresString = genres !== undefined
+      ? (Array.isArray(genres) ? genres.join(', ') : String(genres))
+      : existing.genres;
+
+    db.prepare(`
+      UPDATE movies
+      SET
+        title = ?,
+        tagline = ?,
+        description = ?,
+        release_year = ?,
+        release_date = ?,
+        duration = ?,
+        director = ?,
+        cast = ?,
+        genres = ?,
+        poster_url = ?,
+        backdrop_url = ?,
+        trailer_url = ?,
+        updated_at = CURRENT_TIMESTAMP
+      WHERE id = ?
+    `).run(
+      title !== undefined ? title.trim() : existing.title,
+      tagline !== undefined ? tagline.trim() : (existing.tagline || ''),
+      description !== undefined ? description.trim() : existing.description,
+      nextYear,
+      nextDate,
+      duration !== undefined ? (parseInt(duration, 10) || existing.duration) : existing.duration,
+      director !== undefined ? director.trim() : existing.director,
+      castString,
+      genresString,
+      poster_url !== undefined ? poster_url.trim() : existing.poster_url,
+      backdrop_url !== undefined ? (backdrop_url.trim() || existing.poster_url) : existing.backdrop_url,
+      trailer_url !== undefined ? trailer_url.trim() : (existing.trailer_url || ''),
+      id
+    );
+
+    updateMovieRating(id);
+
+    const updated = db.prepare('SELECT * FROM movies WHERE id = ?').get(id);
+
+    return res.json({
+      success: true,
+      message: 'Movie updated and ratings synchronized!',
+      data: formatMovieRecord(updated)
+    });
+  } catch (error) {
+    console.error('updateMovie error:', error);
+    return res.status(500).json({ success: false, message: 'Failed to update movie.' });
   }
 }
 
@@ -308,9 +410,9 @@ function getPreviousMovies(req, res) {
 
     let orderSql = 'ORDER BY avg_rating DESC, total_reviews DESC';
     if (sort === 'oldest') {
-      orderSql = 'ORDER BY release_year ASC';
+      orderSql = `ORDER BY COALESCE(m.release_date, printf('%04d-01-01', m.release_year)) ASC, release_year ASC`;
     } else if (sort === 'newest') {
-      orderSql = 'ORDER BY release_year DESC';
+      orderSql = `ORDER BY COALESCE(m.release_date, printf('%04d-01-01', m.release_year)) DESC, release_year DESC`;
     } else if (sort === 'most_reviewed') {
       orderSql = 'ORDER BY total_reviews DESC, avg_rating DESC';
     } else if (sort === 'title_asc') {
@@ -345,12 +447,7 @@ function getPreviousMovies(req, res) {
       vintage: db.prepare(`SELECT COUNT(*) as c FROM movies WHERE release_year < 1990`).get().c
     };
 
-    const formatted = movies.map(m => ({
-      ...m,
-      is_in_watchlist: Boolean(m.is_in_watchlist),
-      genres: m.genres ? m.genres.split(',').map(g => g.trim()) : [],
-      cast: m.cast ? m.cast.split(',').map(c => c.trim()) : []
-    }));
+    const formatted = movies.map(formatMovieRecord);
 
     return res.json({
       success: true,
@@ -375,5 +472,6 @@ module.exports = {
   getMovieById,
   getFeaturedMovie,
   getGenres,
-  createMovie
+  createMovie,
+  updateMovie
 };
