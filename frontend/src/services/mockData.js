@@ -143,6 +143,7 @@ export const initialMovies = [
     tagline: 'Why so serious?',
     description: 'When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.',
     release_year: 2008,
+    release_date: '2008-07-18',
     duration: 152,
     director: 'Christopher Nolan',
     cast: ['Christian Bale', 'Heath Ledger', 'Aaron Eckhart', 'Michael Caine', 'Maggie Gyllenhaal'],
@@ -151,8 +152,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=EXeTwQWrcwY',
     avg_rating: 4.9,
-    total_reviews: 1,
-    created_at: '2024-01-08 00:00:00',
+    total_reviews: 2,
+    created_at: '2008-07-18 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -563,7 +564,7 @@ export const initialReviews = [
   {
     id: 3,
     movie_id: 8,
-    user_id: 2,
+    user_id: 3,
     username: 'alex_critic',
     avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
     rating: 5,
@@ -571,7 +572,20 @@ export const initialReviews = [
     content: 'Heath Ledger’s Joker is an electric, terrifying presence from his very first frame. The philosophical tug-of-war between chaos and order elevates this beyond standard action cinema into a modern tragedy.',
     spoilers: 0,
     likes_count: 45,
-    created_at: '2024-02-03 18:45:00'
+    created_at: '2008-07-22 18:45:00'
+  },
+  {
+    id: 113,
+    movie_id: 8,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Relentless crime saga anchored by IMAX scale and moral weight',
+    content: 'From the opening bank heist to Harvey Dent’s tragedy, Nolan crafts a taut Michael Mann-style crime epic that never lets go.',
+    spoilers: 0,
+    likes_count: 33,
+    created_at: '2008-08-05 22:15:00'
   },
   {
     id: 4,

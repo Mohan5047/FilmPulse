@@ -141,6 +141,7 @@ const moviesData = [
     tagline: 'Why so serious?',
     description: 'When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.',
     release_year: 2008,
+    release_date: '2008-07-18',
     duration: 152,
     director: 'Christopher Nolan',
     cast: 'Christian Bale, Heath Ledger, Aaron Eckhart, Michael Caine, Maggie Gyllenhaal',
@@ -459,7 +460,18 @@ const sampleReviews = [
     title: 'Heath Ledger redefined the superhero genre forever',
     content: 'Heath Ledger’s Joker is an electric, terrifying presence from his very first frame. The philosophical tug-of-war between chaos and order elevates this beyond standard action cinema into a modern tragedy.',
     spoilers: 0,
-    likes: 45
+    likes: 45,
+    created_at: '2008-07-22 18:45:00'
+  },
+  {
+    movieIndex: 7, // The Dark Knight
+    userIndex: 0,
+    rating: 4.8,
+    title: 'Relentless crime saga anchored by IMAX scale and moral weight',
+    content: 'From the opening bank heist to Harvey Dent’s tragedy, Nolan crafts a taut Michael Mann-style crime epic that never lets go.',
+    spoilers: 0,
+    likes: 33,
+    created_at: '2008-08-05 22:15:00'
   },
   {
     movieIndex: 8, // The Lord of the Rings
