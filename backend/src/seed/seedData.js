@@ -269,6 +269,7 @@ const moviesData = [
     tagline: 'The world will never be the same once you\'ve seen it through the eyes of Forrest Gump.',
     description: 'The history of the United States from the 1950s to the \'70s unfolds from the perspective of an Alabama man with an IQ of 75, who yearns to be reunited with his childhood sweetheart.',
     release_year: 1994,
+    release_date: '1994-07-06',
     duration: 142,
     director: 'Robert Zemeckis',
     cast: 'Tom Hanks, Robin Wright, Gary Sinise, Sally Field',
@@ -640,6 +641,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 27,
     created_at: '1994-11-11 19:00:00'
+  },
+  {
+    movieIndex: 16, // Forrest Gump
+    userIndex: 1,
+    rating: 5,
+    title: 'Bittersweet Americana brimming with warmth and quiet grace',
+    content: 'Tom Hanks makes every historical detour deeply personal while Gary Sinise’s Lieutenant Dan provides an aching emotional core.',
+    spoilers: 0,
+    likes: 34,
+    created_at: '1994-07-12 17:20:00'
+  },
+  {
+    movieIndex: 16, // Forrest Gump
+    userIndex: 3,
+    rating: 4.6,
+    title: 'Silvestri’s feather motif lifts decades of memory into magic',
+    content: 'A sweeping journey across music, heartbreak, and perseverance anchored by earnest performances.',
+    spoilers: 0,
+    likes: 22,
+    created_at: '1994-08-01 19:45:00'
   },
   {
     movieIndex: 19, // The Godfather

@@ -316,6 +316,7 @@ export const initialMovies = [
     tagline: 'The world will never be the same once you\'ve seen it through the eyes of Forrest Gump.',
     description: 'The history of the United States from the 1950s to the \'70s unfolds from the perspective of an Alabama man with an IQ of 75, who yearns to be reunited with his childhood sweetheart.',
     release_year: 1994,
+    release_date: '1994-07-06',
     duration: 142,
     director: 'Robert Zemeckis',
     cast: ['Tom Hanks', 'Robin Wright', 'Gary Sinise', 'Sally Field'],
@@ -324,8 +325,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=bLvqoHBptjg',
     avg_rating: 4.8,
-    total_reviews: 1,
-    created_at: '2024-01-17 00:00:00',
+    total_reviews: 2,
+    created_at: '1994-07-06 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -802,6 +803,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 27,
     created_at: '1994-11-11 19:00:00'
+  },
+  {
+    id: 129,
+    movie_id: 17,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Bittersweet Americana brimming with warmth and quiet grace',
+    content: 'Tom Hanks makes every historical detour deeply personal while Gary Sinise’s Lieutenant Dan provides an aching emotional core.',
+    spoilers: 0,
+    likes_count: 34,
+    created_at: '1994-07-12 17:20:00'
+  },
+  {
+    id: 130,
+    movie_id: 17,
+    user_id: 4,
+    username: 'elena_rodriguez',
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+    rating: 4.6,
+    title: 'Silvestri’s feather motif lifts decades of memory into magic',
+    content: 'A sweeping journey across music, heartbreak, and perseverance anchored by earnest performances.',
+    spoilers: 0,
+    likes_count: 22,
+    created_at: '1994-08-01 19:45:00'
   },
   {
     id: 5,
