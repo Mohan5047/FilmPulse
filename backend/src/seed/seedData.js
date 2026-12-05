@@ -313,6 +313,7 @@ const moviesData = [
     tagline: 'An offer you can\'t refuse.',
     description: 'The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.',
     release_year: 1972,
+    release_date: '1972-03-24',
     duration: 175,
     director: 'Francis Ford Coppola',
     cast: 'Marlon Brando, Al Pacino, James Caan, Robert Duvall, Diane Keaton',
@@ -711,7 +712,18 @@ const sampleReviews = [
     title: 'The undisputed benchmark of dramatic storytelling',
     content: 'Marlon Brando and Al Pacino deliver career-defining performances. Nino Rota’s haunting score and Gordon Willis’ shadowed cinematography are pure cinema royalty.',
     spoilers: 0,
-    likes: 48
+    likes: 48,
+    created_at: '1972-03-30 14:00:00'
+  },
+  {
+    movieIndex: 19, // The Godfather
+    userIndex: 1,
+    rating: 5,
+    title: 'Operatic family tragedy bathed in chiaroscuro shadow',
+    content: 'Every gesture from Brando and Al Pacino’s chilling transformation in the final baptism montage earns its place in film history.',
+    spoilers: 0,
+    likes: 35,
+    created_at: '1972-04-14 19:30:00'
   }
 ];
 

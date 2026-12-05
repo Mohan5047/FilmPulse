@@ -375,6 +375,7 @@ export const initialMovies = [
     tagline: 'An offer you can\'t refuse.',
     description: 'The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.',
     release_year: 1972,
+    release_date: '1972-03-24',
     duration: 175,
     director: 'Francis Ford Coppola',
     cast: ['Marlon Brando', 'Al Pacino', 'James Caan', 'Robert Duvall', 'Diane Keaton'],
@@ -382,9 +383,9 @@ export const initialMovies = [
     poster_url: 'https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=sY1S34973zA',
-    avg_rating: 4.9,
-    total_reviews: 1,
-    created_at: '2024-01-20 00:00:00',
+    avg_rating: 5,
+    total_reviews: 2,
+    created_at: '1972-03-24 00:00:00',
     is_in_watchlist: false
   }
 ];
@@ -887,7 +888,7 @@ export const initialReviews = [
   {
     id: 5,
     movie_id: 20,
-    user_id: 2,
+    user_id: 3,
     username: 'alex_critic',
     avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
     rating: 5,
@@ -895,6 +896,19 @@ export const initialReviews = [
     content: 'Marlon Brando and Al Pacino deliver career-defining performances. Nino Rota’s haunting score and Gordon Willis’ shadowed cinematography are pure cinema royalty.',
     spoilers: 0,
     likes_count: 48,
-    created_at: '2024-02-05 14:00:00'
+    created_at: '1972-03-30 14:00:00'
+  },
+  {
+    id: 135,
+    movie_id: 20,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Operatic family tragedy bathed in chiaroscuro shadow',
+    content: 'Every gesture from Brando and Al Pacino’s chilling transformation in the final baptism montage earns its place in film history.',
+    spoilers: 0,
+    likes_count: 35,
+    created_at: '1972-04-14 19:30:00'
   }
 ];
