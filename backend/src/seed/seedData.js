@@ -255,6 +255,7 @@ const moviesData = [
     tagline: 'Just because you are a character doesn\'t mean you have character.',
     description: 'The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.',
     release_year: 1994,
+    release_date: '1994-10-14',
     duration: 154,
     director: 'Quentin Tarantino',
     cast: 'John Travolta, Uma Thurman, Samuel L. Jackson, Bruce Willis',
@@ -619,6 +620,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 44,
     created_at: '1994-10-25 14:40:00'
+  },
+  {
+    movieIndex: 15, // Pulp Fiction
+    userIndex: 2,
+    rating: 5,
+    title: 'Nonlinear storytelling at its sharpest and coolest',
+    content: 'Quentin Tarantino scrambles time into pure adrenaline, pairing Samuel L. Jackson’s Ezekiel monologue with unforgettable surf-rock needle drops.',
+    spoilers: 0,
+    likes: 36,
+    created_at: '1994-10-21 20:15:00'
+  },
+  {
+    movieIndex: 15, // Pulp Fiction
+    userIndex: 0,
+    rating: 4.6,
+    title: 'Dialogue that crackles like live wire across every vignette',
+    content: 'Uma Thurman, John Travolta, and Bruce Willis glide through razor-witted set pieces that reinvented 90s independent cinema.',
+    spoilers: 0,
+    likes: 27,
+    created_at: '1994-11-11 19:00:00'
   },
   {
     movieIndex: 19, // The Godfather

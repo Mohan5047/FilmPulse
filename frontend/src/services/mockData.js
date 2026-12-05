@@ -297,6 +297,7 @@ export const initialMovies = [
     tagline: 'Just because you are a character doesn\'t mean you have character.',
     description: 'The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.',
     release_year: 1994,
+    release_date: '1994-10-14',
     duration: 154,
     director: 'Quentin Tarantino',
     cast: ['John Travolta', 'Uma Thurman', 'Samuel L. Jackson', 'Bruce Willis'],
@@ -305,8 +306,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=s7EdQ4FqbhY',
     avg_rating: 4.8,
-    total_reviews: 1,
-    created_at: '2024-01-16 00:00:00',
+    total_reviews: 2,
+    created_at: '1994-10-14 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -775,6 +776,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 44,
     created_at: '1994-10-25 14:40:00'
+  },
+  {
+    id: 127,
+    movie_id: 16,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Nonlinear storytelling at its sharpest and coolest',
+    content: 'Quentin Tarantino scrambles time into pure adrenaline, pairing Samuel L. Jackson’s Ezekiel monologue with unforgettable surf-rock needle drops.',
+    spoilers: 0,
+    likes_count: 36,
+    created_at: '1994-10-21 20:15:00'
+  },
+  {
+    id: 128,
+    movie_id: 16,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 4.6,
+    title: 'Dialogue that crackles like live wire across every vignette',
+    content: 'Uma Thurman, John Travolta, and Bruce Willis glide through razor-witted set pieces that reinvented 90s independent cinema.',
+    spoilers: 0,
+    likes_count: 27,
+    created_at: '1994-11-11 19:00:00'
   },
   {
     id: 5,
