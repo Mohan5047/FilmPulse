@@ -103,6 +103,7 @@ export const initialMovies = [
     tagline: 'The road to greatness can take you to the edge.',
     description: 'A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student\'s potential.',
     release_year: 2014,
+    release_date: '2014-10-10',
     duration: 107,
     director: 'Damien Chazelle',
     cast: ['Miles Teller', 'J.K. Simmons', 'Paul Reiser', 'Melissa Benoist'],
@@ -111,8 +112,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=7d_jQycdQGo',
     avg_rating: 4.8,
-    total_reviews: 1,
-    created_at: '2024-01-06 00:00:00',
+    total_reviews: 2,
+    created_at: '2014-10-10 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -505,6 +506,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 26,
     created_at: '2014-11-28 20:40:00'
+  },
+  {
+    id: 109,
+    movie_id: 6,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Exhausting, electrifying, and utterly relentless',
+    content: 'Miles Teller and J.K. Simmons produce pure lightning. The final 10 minutes (Caravan solo) is one of the greatest climaxes in modern cinema. Not quite my tempo!',
+    spoilers: 0,
+    likes_count: 40,
+    created_at: '2014-10-15 17:00:00'
+  },
+  {
+    id: 110,
+    movie_id: 6,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 4.6,
+    title: 'Edited like a drum solo from the first snare hit',
+    content: 'J.K. Simmons turns psychological intimidation into pure screen electricity while Miles Teller leaves blood on the cymbals.',
+    spoilers: 0,
+    likes_count: 28,
+    created_at: '2014-10-29 21:05:00'
   },
   {
     id: 3,

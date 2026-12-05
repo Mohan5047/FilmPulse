@@ -111,6 +111,7 @@ const moviesData = [
     tagline: 'The road to greatness can take you to the edge.',
     description: 'A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student\'s potential.',
     release_year: 2014,
+    release_date: '2014-10-10',
     duration: 107,
     director: 'Damien Chazelle',
     cast: 'Miles Teller, J.K. Simmons, Paul Reiser, Melissa Benoist',
@@ -417,7 +418,18 @@ const sampleReviews = [
     title: 'Exhausting, electrifying, and utterly relentless',
     content: 'Miles Teller and J.K. Simmons produce pure lightning. The final 10 minutes (Caravan solo) is one of the greatest climaxes in modern cinema. Not quite my tempo!',
     spoilers: 0,
-    likes: 40
+    likes: 40,
+    created_at: '2014-10-15 17:00:00'
+  },
+  {
+    movieIndex: 5, // Whiplash
+    userIndex: 2,
+    rating: 4.6,
+    title: 'Edited like a drum solo from the first snare hit',
+    content: 'J.K. Simmons turns psychological intimidation into pure screen electricity while Miles Teller leaves blood on the cymbals.',
+    spoilers: 0,
+    likes: 28,
+    created_at: '2014-10-29 21:05:00'
   },
   {
     movieIndex: 6, // Inception
