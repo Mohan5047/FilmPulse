@@ -241,6 +241,7 @@ const moviesData = [
     tagline: 'Fear can hold you prisoner. Hope can set you free.',
     description: 'Over the course of several years, two convicts form a friendship, seeking consolation and, eventually, redemption through basic compassion.',
     release_year: 1994,
+    release_date: '1994-09-23',
     duration: 142,
     director: 'Frank Darabont',
     cast: 'Tim Robbins, Morgan Freeman, Bob Gunton, William Sadler',
@@ -606,7 +607,18 @@ const sampleReviews = [
     title: 'The ultimate tale of patience, friendship, and hope',
     content: 'Morgan Freeman’s narration and Tim Robbins’ quiet resilience make this one of the most heartwarming and uplifting cinema experiences ever created.',
     spoilers: 0,
-    likes: 50
+    likes: 50,
+    created_at: '1994-10-02 18:00:00'
+  },
+  {
+    movieIndex: 14, // The Shawshank Redemption
+    userIndex: 0,
+    rating: 5,
+    title: 'Roger Deakins’ amber glow meets Frank Darabont’s tender patience',
+    content: 'Few endings in cinema history feel as deeply earned as Red walking along Zihuatanejo’s shore.',
+    spoilers: 0,
+    likes: 44,
+    created_at: '1994-10-25 14:40:00'
   },
   {
     movieIndex: 19, // The Godfather

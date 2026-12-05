@@ -278,6 +278,7 @@ export const initialMovies = [
     tagline: 'Fear can hold you prisoner. Hope can set you free.',
     description: 'Over the course of several years, two convicts form a friendship, seeking consolation and, eventually, redemption through basic compassion.',
     release_year: 1994,
+    release_date: '1994-09-23',
     duration: 142,
     director: 'Frank Darabont',
     cast: ['Tim Robbins', 'Morgan Freeman', 'Bob Gunton', 'William Sadler'],
@@ -285,9 +286,9 @@ export const initialMovies = [
     poster_url: 'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=PLl99DlL6b4',
-    avg_rating: 4.9,
-    total_reviews: 1,
-    created_at: '2024-01-15 00:00:00',
+    avg_rating: 5,
+    total_reviews: 2,
+    created_at: '1994-09-23 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -748,6 +749,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 29,
     created_at: '1998-01-12 20:00:00'
+  },
+  {
+    id: 125,
+    movie_id: 15,
+    user_id: 4,
+    username: 'elena_rodriguez',
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'The ultimate tale of patience, friendship, and hope',
+    content: 'Morgan Freeman’s narration and Tim Robbins’ quiet resilience make this one of the most heartwarming and uplifting cinema experiences ever created.',
+    spoilers: 0,
+    likes_count: 50,
+    created_at: '1994-10-02 18:00:00'
+  },
+  {
+    id: 126,
+    movie_id: 15,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Roger Deakins’ amber glow meets Frank Darabont’s tender patience',
+    content: 'Few endings in cinema history feel as deeply earned as Red walking along Zihuatanejo’s shore.',
+    spoilers: 0,
+    likes_count: 44,
+    created_at: '1994-10-25 14:40:00'
   },
   {
     id: 5,
