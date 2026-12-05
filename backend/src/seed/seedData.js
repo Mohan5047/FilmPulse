@@ -213,6 +213,7 @@ const moviesData = [
     tagline: 'Mischief. Mayhem. Soap.',
     description: 'An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.',
     release_year: 1999,
+    release_date: '1999-10-15',
     duration: 139,
     director: 'David Fincher',
     cast: 'Brad Pitt, Edward Norton, Helena Bonham Carter, Meat Loaf',
@@ -556,6 +557,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 28,
     created_at: '1999-04-21 19:00:00'
+  },
+  {
+    movieIndex: 12, // Fight Club
+    userIndex: 2,
+    rating: 5,
+    title: 'Razor-sharp satire dressed in bruised leather',
+    content: 'David Fincher’s feverish pacing and Edward Norton’s dry voiceover deliver one of the most audacious late-90s portraits of alienation.',
+    spoilers: 0,
+    likes: 32,
+    created_at: '1999-10-20 22:00:00'
+  },
+  {
+    movieIndex: 12, // Fight Club
+    userIndex: 3,
+    rating: 4.6,
+    title: 'Wickedly dark, impeccably edited, and endlessly quotable',
+    content: 'The Dust Brothers’ pounding score and Brad Pitt’s electric charisma reward every second viewing after the twist lands.',
+    spoilers: 0,
+    likes: 24,
+    created_at: '1999-11-08 18:15:00'
   },
   {
     movieIndex: 14, // The Shawshank Redemption

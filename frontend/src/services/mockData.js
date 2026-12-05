@@ -240,6 +240,7 @@ export const initialMovies = [
     tagline: 'Mischief. Mayhem. Soap.',
     description: 'An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.',
     release_year: 1999,
+    release_date: '1999-10-15',
     duration: 139,
     director: 'David Fincher',
     cast: ['Brad Pitt', 'Edward Norton', 'Helena Bonham Carter', 'Meat Loaf'],
@@ -248,8 +249,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=qtRKdV9EIJU',
     avg_rating: 4.8,
-    total_reviews: 1,
-    created_at: '2024-01-13 00:00:00',
+    total_reviews: 2,
+    created_at: '1999-10-15 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -694,6 +695,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 28,
     created_at: '1999-04-21 19:00:00'
+  },
+  {
+    id: 121,
+    movie_id: 13,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Razor-sharp satire dressed in bruised leather',
+    content: 'David Fincher’s feverish pacing and Edward Norton’s dry voiceover deliver one of the most audacious late-90s portraits of alienation.',
+    spoilers: 0,
+    likes_count: 32,
+    created_at: '1999-10-20 22:00:00'
+  },
+  {
+    id: 122,
+    movie_id: 13,
+    user_id: 4,
+    username: 'elena_rodriguez',
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+    rating: 4.6,
+    title: 'Wickedly dark, impeccably edited, and endlessly quotable',
+    content: 'The Dust Brothers’ pounding score and Brad Pitt’s electric charisma reward every second viewing after the twist lands.',
+    spoilers: 0,
+    likes_count: 24,
+    created_at: '1999-11-08 18:15:00'
   },
   {
     id: 5,
