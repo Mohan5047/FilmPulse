@@ -199,6 +199,7 @@ const moviesData = [
     tagline: 'Welcome to the Real World.',
     description: 'When a beautiful stranger leads computer hacker Neo to a forbidding underworld, he discovers the shocking truth--the life he knows is the elaborate deception of an evil cyber-intelligence.',
     release_year: 1999,
+    release_date: '1999-03-31',
     duration: 136,
     director: 'Lana Wachowski, Lilly Wachowski',
     cast: 'Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss, Hugo Weaving',
@@ -543,7 +544,18 @@ const sampleReviews = [
     title: 'Revolutionized action cinema and sci-fi philosophy',
     content: 'Bullet time, leather trench coats, and questions about simulated reality that still resonate today. Keanu Reeves was born to play Neo.',
     spoilers: 0,
-    likes: 39
+    likes: 39,
+    created_at: '1999-04-04 10:15:00'
+  },
+  {
+    movieIndex: 11, // The Matrix
+    userIndex: 2,
+    rating: 4.8,
+    title: 'Cyberpunk kineticism that still looks decades ahead',
+    content: 'From the lobby shootout to Morpheus’s red pill speech, every frame exudes razor-sharp style and mythic conviction.',
+    spoilers: 0,
+    likes: 28,
+    created_at: '1999-04-21 19:00:00'
   },
   {
     movieIndex: 14, // The Shawshank Redemption

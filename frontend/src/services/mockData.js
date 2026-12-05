@@ -221,6 +221,7 @@ export const initialMovies = [
     tagline: 'Welcome to the Real World.',
     description: 'When a beautiful stranger leads computer hacker Neo to a forbidding underworld, he discovers the shocking truth--the life he knows is the elaborate deception of an evil cyber-intelligence.',
     release_year: 1999,
+    release_date: '1999-03-31',
     duration: 136,
     director: 'Lana Wachowski, Lilly Wachowski',
     cast: ['Keanu Reeves', 'Laurence Fishburne', 'Carrie-Anne Moss', 'Hugo Weaving'],
@@ -229,8 +230,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=vKQi3bBA1y8',
     avg_rating: 4.9,
-    total_reviews: 1,
-    created_at: '2024-01-12 00:00:00',
+    total_reviews: 2,
+    created_at: '1999-03-31 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -679,7 +680,20 @@ export const initialReviews = [
     content: 'Bullet time, leather trench coats, and questions about simulated reality that still resonate today. Keanu Reeves was born to play Neo.',
     spoilers: 0,
     likes_count: 39,
-    created_at: '2024-02-04 10:15:00'
+    created_at: '1999-04-04 10:15:00'
+  },
+  {
+    id: 120,
+    movie_id: 12,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Cyberpunk kineticism that still looks decades ahead',
+    content: 'From the lobby shootout to Morpheus’s red pill speech, every frame exudes razor-sharp style and mythic conviction.',
+    spoilers: 0,
+    likes_count: 28,
+    created_at: '1999-04-21 19:00:00'
   },
   {
     id: 5,
