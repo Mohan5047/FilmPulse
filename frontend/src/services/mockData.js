@@ -25,6 +25,7 @@ export const initialMovies = [
     tagline: 'The world forever changes.',
     description: 'The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb during World War II.',
     release_year: 2023,
+    release_date: '2023-07-21',
     duration: 180,
     director: 'Christopher Nolan',
     cast: ['Cillian Murphy', 'Emily Blunt', 'Matt Damon', 'Robert Downey Jr.', 'Florence Pugh'],
@@ -33,8 +34,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=uYPbbksJxIg',
     avg_rating: 4.9,
-    total_reviews: 1,
-    created_at: '2024-01-02 00:00:00',
+    total_reviews: 2,
+    created_at: '2023-07-21 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -397,6 +398,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 19,
     created_at: '2024-03-18 19:30:00'
+  },
+  {
+    id: 102,
+    movie_id: 2,
+    user_id: 4,
+    username: 'elena_rodriguez',
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Haunting, visceral, and a masterclass in tension',
+    content: 'Cillian Murphy’s piercing gaze conveys decades of internal torment. The Trinity test sequence is sheer cinematic wizardry without a single drop of CGI.',
+    spoilers: 0,
+    likes_count: 35,
+    created_at: '2023-07-26 14:20:00'
+  },
+  {
+    id: 103,
+    movie_id: 2,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Relentless biographical drama driven by thunderous sound',
+    content: 'Nolan turns courtroom transcripts and physics equations into a ticking-clock thriller. Robert Downey Jr. delivers a career-best supporting turn.',
+    spoilers: 0,
+    likes_count: 24,
+    created_at: '2023-08-10 20:00:00'
   },
   {
     id: 2,

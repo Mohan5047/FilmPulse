@@ -53,6 +53,7 @@ const moviesData = [
     tagline: 'The world forever changes.',
     description: 'The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb during World War II.',
     release_year: 2023,
+    release_date: '2023-07-21',
     duration: 180,
     director: 'Christopher Nolan',
     cast: 'Cillian Murphy, Emily Blunt, Matt Damon, Robert Downey Jr., Florence Pugh',
@@ -333,7 +334,18 @@ const sampleReviews = [
     title: 'Haunting, visceral, and a masterclass in tension',
     content: 'Cillian Murphy’s piercing gaze conveys decades of internal torment. The Trinity test sequence is sheer cinematic wizardry without a single drop of CGI.',
     spoilers: 0,
-    likes: 35
+    likes: 35,
+    created_at: '2023-07-26 14:20:00'
+  },
+  {
+    movieIndex: 1, // Oppenheimer
+    userIndex: 0,
+    rating: 4.8,
+    title: 'Relentless biographical drama driven by thunderous sound',
+    content: 'Nolan turns courtroom transcripts and physics equations into a ticking-clock thriller. Robert Downey Jr. delivers a career-best supporting turn.',
+    spoilers: 0,
+    likes: 24,
+    created_at: '2023-08-10 20:00:00'
   },
   {
     movieIndex: 2, // Across the Spider-Verse
