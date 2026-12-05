@@ -83,6 +83,7 @@ const moviesData = [
     tagline: 'Act like you own the place.',
     description: 'Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.',
     release_year: 2019,
+    release_date: '2019-05-30',
     duration: 132,
     director: 'Bong Joon Ho',
     cast: 'Song Kang-ho, Lee Sun-kyun, Cho Yeo-jeong, Choi Woo-shik, Park So-dam',
@@ -375,7 +376,18 @@ const sampleReviews = [
     title: 'A razor-sharp satire that transforms seamlessly into a thriller',
     content: 'Bong Joon Ho crafted an airtight script with unforgettable production design. The way the architecture reflects the socio-economic division is genius. The mid-movie shift will leave your jaw on the floor.',
     spoilers: 0,
-    likes: 31
+    likes: 31,
+    created_at: '2019-06-14 15:00:00'
+  },
+  {
+    movieIndex: 3, // Parasite
+    userIndex: 0,
+    rating: 4.8,
+    title: 'Architectural storytelling and blistering social tension',
+    content: 'Every stair, window, and basement frame reinforces Bong Joon Ho’s biting class allegory without ever slowing the pulse.',
+    spoilers: 0,
+    likes: 23,
+    created_at: '2019-10-18 19:15:00'
   },
   {
     movieIndex: 4, // Interstellar

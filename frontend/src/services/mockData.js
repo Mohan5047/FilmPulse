@@ -65,6 +65,7 @@ export const initialMovies = [
     tagline: 'Act like you own the place.',
     description: 'Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.',
     release_year: 2019,
+    release_date: '2019-05-30',
     duration: 132,
     director: 'Bong Joon Ho',
     cast: ['Song Kang-ho', 'Lee Sun-kyun', 'Cho Yeo-jeong', 'Choi Woo-shik', 'Park So-dam'],
@@ -73,8 +74,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=5xH0RzeSojI',
     avg_rating: 4.9,
-    total_reviews: 1,
-    created_at: '2024-01-04 00:00:00',
+    total_reviews: 2,
+    created_at: '2019-05-30 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -451,6 +452,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 29,
     created_at: '2023-06-19 21:10:00'
+  },
+  {
+    id: 106,
+    movie_id: 4,
+    user_id: 4,
+    username: 'elena_rodriguez',
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'A razor-sharp satire that transforms seamlessly into a thriller',
+    content: 'Bong Joon Ho crafted an airtight script with unforgettable production design. The way the architecture reflects the socio-economic division is genius. The mid-movie shift will leave your jaw on the floor.',
+    spoilers: 0,
+    likes_count: 31,
+    created_at: '2019-06-14 15:00:00'
+  },
+  {
+    id: 107,
+    movie_id: 4,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Architectural storytelling and blistering social tension',
+    content: 'Every stair, window, and basement frame reinforces Bong Joon Ho’s biting class allegory without ever slowing the pulse.',
+    spoilers: 0,
+    likes_count: 23,
+    created_at: '2019-10-18 19:15:00'
   },
   {
     id: 2,
