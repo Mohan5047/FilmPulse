@@ -162,6 +162,7 @@ export const initialMovies = [
     tagline: 'One ring to rule them all.',
     description: 'A meek Hobbit from the Shire and eight companions set out on a journey to destroy the powerful One Ring and save Middle-earth from the Dark Lord Sauron.',
     release_year: 2001,
+    release_date: '2001-12-19',
     duration: 178,
     director: 'Peter Jackson',
     cast: ['Elijah Wood', 'Ian McKellen', 'Viggo Mortensen', 'Orlando Bloom', 'Sean Astin'],
@@ -170,8 +171,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=V75dMMIW2B4',
     avg_rating: 4.9,
-    total_reviews: 1,
-    created_at: '2024-01-09 00:00:00',
+    total_reviews: 2,
+    created_at: '2001-12-19 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -586,6 +587,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 33,
     created_at: '2008-08-05 22:15:00'
+  },
+  {
+    id: 114,
+    movie_id: 9,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'The gold standard of epic fantasy filmmaking',
+    content: 'Howard Shore’s Shire theme brings an instant wave of emotion. Peter Jackson created an immersive fantasy world with practical effects and breathtaking landscapes that still hold up flawlessly today.',
+    spoilers: 0,
+    likes_count: 42,
+    created_at: '2001-12-23 17:30:00'
+  },
+  {
+    id: 115,
+    movie_id: 9,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Breathtaking world-building anchored by tactile craft',
+    content: 'From Bag End to Moria, Howard Shore’s melodies and New Zealand’s vistas forge an unforgettable mythic quest.',
+    spoilers: 0,
+    likes_count: 29,
+    created_at: '2002-01-05 19:00:00'
   },
   {
     id: 4,

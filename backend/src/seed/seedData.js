@@ -155,6 +155,7 @@ const moviesData = [
     tagline: 'One ring to rule them all.',
     description: 'A meek Hobbit from the Shire and eight companions set out on a journey to destroy the powerful One Ring and save Middle-earth from the Dark Lord Sauron.',
     release_year: 2001,
+    release_date: '2001-12-19',
     duration: 178,
     director: 'Peter Jackson',
     cast: 'Elijah Wood, Ian McKellen, Viggo Mortensen, Orlando Bloom, Sean Astin',
@@ -480,7 +481,18 @@ const sampleReviews = [
     title: 'The gold standard of epic fantasy filmmaking',
     content: 'Howard Shore’s Shire theme brings an instant wave of emotion. Peter Jackson created an immersive fantasy world with practical effects and breathtaking landscapes that still hold up flawlessly today.',
     spoilers: 0,
-    likes: 42
+    likes: 42,
+    created_at: '2001-12-23 17:30:00'
+  },
+  {
+    movieIndex: 8, // The Lord of the Rings
+    userIndex: 0,
+    rating: 4.8,
+    title: 'Breathtaking world-building anchored by tactile craft',
+    content: 'From Bag End to Moria, Howard Shore’s melodies and New Zealand’s vistas forge an unforgettable mythic quest.',
+    spoilers: 0,
+    likes: 29,
+    created_at: '2002-01-05 19:00:00'
   },
   {
     movieIndex: 11, // The Matrix
