@@ -200,6 +200,7 @@ export const initialMovies = [
     tagline: 'A hero will rise.',
     description: 'A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.',
     release_year: 2000,
+    release_date: '2000-05-05',
     duration: 155,
     director: 'Ridley Scott',
     cast: ['Russell Crowe', 'Joaquin Phoenix', 'Connie Nielsen', 'Oliver Reed'],
@@ -208,8 +209,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=owK1qxDselE',
     avg_rating: 4.8,
-    total_reviews: 1,
-    created_at: '2024-01-11 00:00:00',
+    total_reviews: 2,
+    created_at: '2000-05-05 00:00:00',
     is_in_watchlist: false
   },
 
@@ -640,6 +641,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 25,
     created_at: '2001-08-14 19:20:00'
+  },
+  {
+    id: 118,
+    movie_id: 11,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Arena spectacle with mythic fury and tragic soul',
+    content: 'Russell Crowe commands every colosseum battle while Hans Zimmer and Lisa Gerrard give Maximus’s vengeance timeless weight.',
+    spoilers: 0,
+    likes_count: 34,
+    created_at: '2000-05-12 19:00:00'
+  },
+  {
+    id: 119,
+    movie_id: 11,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 4.6,
+    title: 'Classic sword-and-sandal epic forged with grit',
+    content: 'Joaquin Phoenix’s scheming Commodus provides a chilling foil to Maximus’s honor and restraint.',
+    spoilers: 0,
+    likes_count: 21,
+    created_at: '2000-06-03 15:40:00'
   },
   {
     id: 4,

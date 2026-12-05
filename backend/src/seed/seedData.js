@@ -183,6 +183,7 @@ const moviesData = [
     tagline: 'A hero will rise.',
     description: 'A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.',
     release_year: 2000,
+    release_date: '2000-05-05',
     duration: 155,
     director: 'Ridley Scott',
     cast: 'Russell Crowe, Joaquin Phoenix, Connie Nielsen, Oliver Reed',
@@ -514,6 +515,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 25,
     created_at: '2001-08-14 19:20:00'
+  },
+  {
+    movieIndex: 10, // Gladiator
+    userIndex: 2,
+    rating: 5,
+    title: 'Arena spectacle with mythic fury and tragic soul',
+    content: 'Russell Crowe commands every colosseum battle while Hans Zimmer and Lisa Gerrard give Maximus’s vengeance timeless weight.',
+    spoilers: 0,
+    likes: 34,
+    created_at: '2000-05-12 19:00:00'
+  },
+  {
+    movieIndex: 10, // Gladiator
+    userIndex: 0,
+    rating: 4.6,
+    title: 'Classic sword-and-sandal epic forged with grit',
+    content: 'Joaquin Phoenix’s scheming Commodus provides a chilling foil to Maximus’s honor and restraint.',
+    spoilers: 0,
+    likes: 21,
+    created_at: '2000-06-03 15:40:00'
   },
   {
     movieIndex: 11, // The Matrix
