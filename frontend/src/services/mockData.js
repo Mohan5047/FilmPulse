@@ -44,6 +44,7 @@ export const initialMovies = [
     tagline: 'It\'s how you wear the mask that matters.',
     description: 'Miles Morales catapults across the Multiverse, where he encounters a team of Spider-People charged with protecting its very existence.',
     release_year: 2023,
+    release_date: '2023-06-02',
     duration: 140,
     director: 'Joaquim Dos Santos, Kemp Powers, Justin K. Thompson',
     cast: ['Shameik Moore', 'Hailee Steinfeld', 'Oscar Isaac', 'Daniel Kaluuya'],
@@ -52,8 +53,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=cqGjhVJWtEg',
     avg_rating: 4.8,
-    total_reviews: 1,
-    created_at: '2024-01-03 00:00:00',
+    total_reviews: 2,
+    created_at: '2023-06-02 00:00:00',
     is_in_watchlist: false
   },
 
@@ -424,6 +425,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 24,
     created_at: '2023-08-10 20:00:00'
+  },
+  {
+    id: 104,
+    movie_id: 3,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 4.5,
+    title: 'Every frame is a canvas of breathtaking art',
+    content: 'The blending of watercolor aesthetics for Gwen\'s world and the gritty India/Mumbattan look is astonishing. It sets an impossibly high bar for animation storytelling.',
+    spoilers: 0,
+    likes_count: 22,
+    created_at: '2023-06-06 16:45:00'
+  },
+  {
+    id: 105,
+    movie_id: 3,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Ambitious multiverse sequel with pure kinetic heart',
+    content: 'Gwen Stacy’s opening arc and Daniel Pemberton’s experimental score elevate animated superhero storytelling to museum-worthy heights.',
+    spoilers: 0,
+    likes_count: 29,
+    created_at: '2023-06-19 21:10:00'
   },
   {
     id: 2,

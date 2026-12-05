@@ -67,6 +67,7 @@ const moviesData = [
     tagline: 'It\'s how you wear the mask that matters.',
     description: 'Miles Morales catapults across the Multiverse, where he encounters a team of Spider-People charged with protecting its very existence.',
     release_year: 2023,
+    release_date: '2023-06-02',
     duration: 140,
     director: 'Joaquim Dos Santos, Kemp Powers, Justin K. Thompson',
     cast: 'Shameik Moore, Hailee Steinfeld, Oscar Isaac, Daniel Kaluuya',
@@ -354,7 +355,18 @@ const sampleReviews = [
     title: 'Every frame is a canvas of breathtaking art',
     content: 'The blending of watercolor aesthetics for Gwen\'s world and the gritty India/Mumbattan look is astonishing. It sets an impossibly high bar for animation storytelling.',
     spoilers: 0,
-    likes: 22
+    likes: 22,
+    created_at: '2023-06-06 16:45:00'
+  },
+  {
+    movieIndex: 2, // Across the Spider-Verse
+    userIndex: 2,
+    rating: 5,
+    title: 'Ambitious multiverse sequel with pure kinetic heart',
+    content: 'Gwen Stacy’s opening arc and Daniel Pemberton’s experimental score elevate animated superhero storytelling to museum-worthy heights.',
+    spoilers: 0,
+    likes: 29,
+    created_at: '2023-06-19 21:10:00'
   },
   {
     movieIndex: 3, // Parasite
