@@ -39,6 +39,7 @@ const moviesData = [
     tagline: 'Long live the fighters.',
     description: 'Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family, facing a choice between love and the fate of the universe.',
     release_year: 2024,
+    release_date: '2024-03-01',
     duration: 166,
     director: 'Denis Villeneuve',
     cast: 'Timothée Chalamet, Zendaya, Rebecca Ferguson, Javier Bardem, Austin Butler',
@@ -312,7 +313,18 @@ const sampleReviews = [
     title: 'A monumental sci-fi epic for the ages',
     content: 'Denis Villeneuve delivers our generation’s Lord of the Rings. The sound design rattles your teeth, the cinematography by Greig Fraser is divine, and Austin Butler is downright chilling.',
     spoilers: 0,
-    likes: 27
+    likes: 27,
+    created_at: '2024-03-05 12:00:00'
+  },
+  {
+    movieIndex: 0, // Dune Part Two
+    userIndex: 1,
+    rating: 4.5,
+    title: 'Visually seismic and deeply tragic',
+    content: 'Villeneuve expands Arrakis into a thunderous operatic spectacle. The monochrome Giedi Prime arena sequence is pure big-screen perfection.',
+    spoilers: 0,
+    likes: 19,
+    created_at: '2024-03-18 19:30:00'
   },
   {
     movieIndex: 1, // Oppenheimer

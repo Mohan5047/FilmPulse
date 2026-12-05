@@ -6,6 +6,7 @@ export const initialMovies = [
     tagline: 'Long live the fighters.',
     description: 'Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family, facing a choice between love and the fate of the universe.',
     release_year: 2024,
+    release_date: '2024-03-01',
     duration: 166,
     director: 'Denis Villeneuve',
     cast: ['Timothée Chalamet', 'Zendaya', 'Rebecca Ferguson', 'Javier Bardem', 'Austin Butler'],
@@ -13,9 +14,9 @@ export const initialMovies = [
     poster_url: 'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=Way9Dexny3w',
-    avg_rating: 4.9,
-    total_reviews: 1,
-    created_at: '2024-01-01 00:00:00',
+    avg_rating: 4.8,
+    total_reviews: 2,
+    created_at: '2024-03-01 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -374,7 +375,7 @@ export const initialReviews = [
   {
     id: 1,
     movie_id: 1,
-    user_id: 2,
+    user_id: 3,
     username: 'alex_critic',
     avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
     rating: 5,
@@ -382,7 +383,20 @@ export const initialReviews = [
     content: 'Denis Villeneuve delivers our generation’s Lord of the Rings. The sound design rattles your teeth, the cinematography by Greig Fraser is divine, and Austin Butler is downright chilling.',
     spoilers: 0,
     likes_count: 27,
-    created_at: '2024-02-01 12:00:00'
+    created_at: '2024-03-05 12:00:00'
+  },
+  {
+    id: 101,
+    movie_id: 1,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 4.5,
+    title: 'Visually seismic and deeply tragic',
+    content: 'Villeneuve expands Arrakis into a thunderous operatic spectacle. The monochrome Giedi Prime arena sequence is pure big-screen perfection.',
+    spoilers: 0,
+    likes_count: 19,
+    created_at: '2024-03-18 19:30:00'
   },
   {
     id: 2,
