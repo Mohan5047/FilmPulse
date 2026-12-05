@@ -297,6 +297,7 @@ const moviesData = [
     tagline: 'Three Decades of Life in the Mafia.',
     description: 'The story of Henry Hill and his life in the mafia, covering his relationship with his wife Karen and his mob partners Jimmy Conway and Tommy DeVito.',
     release_year: 1990,
+    release_date: '1990-09-19',
     duration: 145,
     director: 'Martin Scorsese',
     cast: 'Robert De Niro, Ray Liotta, Joe Pesci, Lorraine Bracco',
@@ -682,6 +683,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 30,
     created_at: '1993-07-04 20:10:00'
+  },
+  {
+    movieIndex: 18, // Goodfellas
+    userIndex: 2,
+    rating: 5,
+    title: 'Propulsive Scorsese masterpiece fueled by pure dread',
+    content: 'From the Copacabana tracking shot to Ray Liotta’s manic third-act paranoia, Scorsese turns mob allure into a breathless cautionary fever dream.',
+    spoilers: 0,
+    likes: 38,
+    created_at: '1990-09-25 21:00:00'
+  },
+  {
+    movieIndex: 18, // Goodfellas
+    userIndex: 0,
+    rating: 4.8,
+    title: 'Joe Pesci and Lorraine Bracco anchor a dazzling ensemble',
+    content: 'Needle-sharp editing by Thelma Schoonmaker makes three decades fly past in a flash.',
+    spoilers: 0,
+    likes: 27,
+    created_at: '1990-10-12 18:30:00'
   },
   {
     movieIndex: 19, // The Godfather

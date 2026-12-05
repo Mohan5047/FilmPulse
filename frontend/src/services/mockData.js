@@ -354,6 +354,7 @@ export const initialMovies = [
     tagline: 'Three Decades of Life in the Mafia.',
     description: 'The story of Henry Hill and his life in the mafia, covering his relationship with his wife Karen and his mob partners Jimmy Conway and Tommy DeVito.',
     release_year: 1990,
+    release_date: '1990-09-19',
     duration: 145,
     director: 'Martin Scorsese',
     cast: ['Robert De Niro', 'Ray Liotta', 'Joe Pesci', 'Lorraine Bracco'],
@@ -361,9 +362,9 @@ export const initialMovies = [
     poster_url: 'https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=qo5jJpHtTX8',
-    avg_rating: 4.8,
-    total_reviews: 1,
-    created_at: '2024-01-19 00:00:00',
+    avg_rating: 4.9,
+    total_reviews: 2,
+    created_at: '1990-09-19 00:00:00',
     is_in_watchlist: false
   },
 
@@ -856,6 +857,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 30,
     created_at: '1993-07-04 20:10:00'
+  },
+  {
+    id: 133,
+    movie_id: 19,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Propulsive Scorsese masterpiece fueled by pure dread',
+    content: 'From the Copacabana tracking shot to Ray Liotta’s manic third-act paranoia, Scorsese turns mob allure into a breathless cautionary fever dream.',
+    spoilers: 0,
+    likes_count: 38,
+    created_at: '1990-09-25 21:00:00'
+  },
+  {
+    id: 134,
+    movie_id: 19,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Joe Pesci and Lorraine Bracco anchor a dazzling ensemble',
+    content: 'Needle-sharp editing by Thelma Schoonmaker makes three decades fly past in a flash.',
+    spoilers: 0,
+    likes_count: 27,
+    created_at: '1990-10-12 18:30:00'
   },
   {
     id: 5,
