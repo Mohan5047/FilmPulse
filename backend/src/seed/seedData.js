@@ -169,6 +169,7 @@ const moviesData = [
     tagline: 'Nothing that happens is ever forgotten, even if you can\'t remember it.',
     description: 'During her family\'s move to the suburbs, a 10-year-old girl wanders into a world ruled by gods, witches, and spirits, and where humans are changed into beasts.',
     release_year: 2001,
+    release_date: '2001-07-20',
     duration: 125,
     director: 'Hayao Miyazaki',
     cast: 'Rumi Hiiragi, Miyu Irino, Mari Natsuki, Takashi Naito',
@@ -493,6 +494,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 29,
     created_at: '2002-01-05 19:00:00'
+  },
+  {
+    movieIndex: 9, // Spirited Away
+    userIndex: 1,
+    rating: 5,
+    title: 'Hand-drawn wonder brimming with heart and quiet awe',
+    content: 'Miyazaki and Joe Hisaishi conjure a bathhouse realm where every spirit feels alive and Chihiro’s quiet courage shines.',
+    spoilers: 0,
+    likes: 37,
+    created_at: '2001-07-28 16:00:00'
+  },
+  {
+    movieIndex: 9, // Spirited Away
+    userIndex: 3,
+    rating: 4.8,
+    title: 'Timeless coming-of-age folklore in animation',
+    content: 'The ocean train sequence alone captures nostalgia, wonder, and bittersweet growing up better than almost any film ever made.',
+    spoilers: 0,
+    likes: 25,
+    created_at: '2001-08-14 19:20:00'
   },
   {
     movieIndex: 11, // The Matrix

@@ -181,6 +181,7 @@ export const initialMovies = [
     tagline: 'Nothing that happens is ever forgotten, even if you can\'t remember it.',
     description: 'During her family\'s move to the suburbs, a 10-year-old girl wanders into a world ruled by gods, witches, and spirits, and where humans are changed into beasts.',
     release_year: 2001,
+    release_date: '2001-07-20',
     duration: 125,
     director: 'Hayao Miyazaki',
     cast: ['Rumi Hiiragi', 'Miyu Irino', 'Mari Natsuki', 'Takashi Naito'],
@@ -188,9 +189,9 @@ export const initialMovies = [
     poster_url: 'https://images.unsplash.com/photo-1578632767115-351597cf2477?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1534447677768-be436bb09401?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=ByXuk9QqQkk',
-    avg_rating: 4.8,
-    total_reviews: 1,
-    created_at: '2024-01-10 00:00:00',
+    avg_rating: 4.9,
+    total_reviews: 2,
+    created_at: '2001-07-20 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -613,6 +614,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 29,
     created_at: '2002-01-05 19:00:00'
+  },
+  {
+    id: 116,
+    movie_id: 10,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Hand-drawn wonder brimming with heart and quiet awe',
+    content: 'Miyazaki and Joe Hisaishi conjure a bathhouse realm where every spirit feels alive and Chihiro’s quiet courage shines.',
+    spoilers: 0,
+    likes_count: 37,
+    created_at: '2001-07-28 16:00:00'
+  },
+  {
+    id: 117,
+    movie_id: 10,
+    user_id: 4,
+    username: 'elena_rodriguez',
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Timeless coming-of-age folklore in animation',
+    content: 'The ocean train sequence alone captures nostalgia, wonder, and bittersweet growing up better than almost any film ever made.',
+    spoilers: 0,
+    likes_count: 25,
+    created_at: '2001-08-14 19:20:00'
   },
   {
     id: 4,
