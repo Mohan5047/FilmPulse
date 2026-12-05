@@ -335,6 +335,7 @@ export const initialMovies = [
     tagline: 'An adventure 65 million years in the making.',
     description: 'A pragmatic paleontologist touring an almost complete theme park on an island in Central America is tasked with protecting a couple of kids after a power failure causes cloned dinosaurs to run loose.',
     release_year: 1993,
+    release_date: '1993-06-11',
     duration: 127,
     director: 'Steven Spielberg',
     cast: ['Sam Neill', 'Laura Dern', 'Jeff Goldblum', 'Richard Attenborough'],
@@ -342,9 +343,9 @@ export const initialMovies = [
     poster_url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=lc0UehYemQA',
-    avg_rating: 4.8,
-    total_reviews: 1,
-    created_at: '2024-01-18 00:00:00',
+    avg_rating: 4.9,
+    total_reviews: 2,
+    created_at: '1993-06-11 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -829,6 +830,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 22,
     created_at: '1994-08-01 19:45:00'
+  },
+  {
+    id: 131,
+    movie_id: 18,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Awe-inspiring blockbuster magic that still breathes',
+    content: 'Spielberg’s marriage of Stan Winston animatronics and ILM dinosaurs makes the first Brachiosaurus reveal and T-Rex rainstorm sequence untouchable.',
+    spoilers: 0,
+    likes_count: 43,
+    created_at: '1993-06-15 16:30:00'
+  },
+  {
+    id: 132,
+    movie_id: 18,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Jeff Goldblum’s chaos theory meets surgical suspense',
+    content: 'Every set piece builds from pure wonder to taut kitchen-cupboard survival horror without losing its sense of scientific curiosity.',
+    spoilers: 0,
+    likes_count: 30,
+    created_at: '1993-07-04 20:10:00'
   },
   {
     id: 5,

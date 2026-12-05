@@ -283,6 +283,7 @@ const moviesData = [
     tagline: 'An adventure 65 million years in the making.',
     description: 'A pragmatic paleontologist touring an almost complete theme park on an island in Central America is tasked with protecting a couple of kids after a power failure causes the park\'s cloned dinosaurs to run loose.',
     release_year: 1993,
+    release_date: '1993-06-11',
     duration: 127,
     director: 'Steven Spielberg',
     cast: 'Sam Neill, Laura Dern, Jeff Goldblum, Richard Attenborough',
@@ -661,6 +662,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 22,
     created_at: '1994-08-01 19:45:00'
+  },
+  {
+    movieIndex: 17, // Jurassic Park
+    userIndex: 0,
+    rating: 5,
+    title: 'Awe-inspiring blockbuster magic that still breathes',
+    content: 'Spielberg’s marriage of Stan Winston animatronics and ILM dinosaurs makes the first Brachiosaurus reveal and T-Rex rainstorm sequence untouchable.',
+    spoilers: 0,
+    likes: 43,
+    created_at: '1993-06-15 16:30:00'
+  },
+  {
+    movieIndex: 17, // Jurassic Park
+    userIndex: 2,
+    rating: 4.8,
+    title: 'Jeff Goldblum’s chaos theory meets surgical suspense',
+    content: 'Every set piece builds from pure wonder to taut kitchen-cupboard survival horror without losing its sense of scientific curiosity.',
+    spoilers: 0,
+    likes: 30,
+    created_at: '1993-07-04 20:10:00'
   },
   {
     movieIndex: 19, // The Godfather
