@@ -125,6 +125,7 @@ const moviesData = [
     tagline: 'Your mind is the scene of the crime.',
     description: 'A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster.',
     release_year: 2010,
+    release_date: '2010-07-16',
     duration: 148,
     director: 'Christopher Nolan',
     cast: 'Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page, Tom Hardy, Ken Watanabe',
@@ -438,7 +439,18 @@ const sampleReviews = [
     title: 'A towering cinematic triumph that demands repeat viewings',
     content: 'Christopher Nolan orchestrates a breathtaking symphony of narrative layers, mind-bending visual effects, and emotional weight. Hans Zimmer’s iconic score gives every scene an impossible level of tension and grandeur.',
     spoilers: 0,
-    likes: 24
+    likes: 24,
+    created_at: '2010-07-20 18:10:00'
+  },
+  {
+    movieIndex: 6, // Inception
+    userIndex: 1,
+    rating: 4.6,
+    title: 'Rotating hallway choreography meets tragic noir intimacy',
+    content: 'Joseph Gordon-Levitt’s zero-gravity fight remains a practical effects marvel, anchored by Marion Cotillard’s haunting shadow over Cobb.',
+    spoilers: 0,
+    likes: 18,
+    created_at: '2010-08-03 20:25:00'
   },
   {
     movieIndex: 7, // The Dark Knight

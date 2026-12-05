@@ -122,6 +122,7 @@ export const initialMovies = [
     tagline: 'Your mind is the scene of the crime.',
     description: 'A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O., but his tragic past may doom the project and his team to disaster.',
     release_year: 2010,
+    release_date: '2010-07-16',
     duration: 148,
     director: 'Christopher Nolan',
     cast: ['Leonardo DiCaprio', 'Joseph Gordon-Levitt', 'Elliot Page', 'Tom Hardy', 'Ken Watanabe'],
@@ -130,8 +131,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=YoHD9XEInc0',
     avg_rating: 4.8,
-    total_reviews: 1,
-    created_at: '2024-01-07 00:00:00',
+    total_reviews: 2,
+    created_at: '2010-07-16 00:00:00',
     is_in_watchlist: false
   },
 
@@ -532,6 +533,32 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 28,
     created_at: '2014-10-29 21:05:00'
+  },
+  {
+    id: 111,
+    movie_id: 7,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'A towering cinematic triumph that demands repeat viewings',
+    content: 'Christopher Nolan orchestrates a breathtaking symphony of narrative layers, mind-bending visual effects, and emotional weight. Hans Zimmer’s iconic score gives every scene an impossible level of tension and grandeur.',
+    spoilers: 0,
+    likes_count: 24,
+    created_at: '2010-07-20 18:10:00'
+  },
+  {
+    id: 112,
+    movie_id: 7,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 4.6,
+    title: 'Rotating hallway choreography meets tragic noir intimacy',
+    content: 'Joseph Gordon-Levitt’s zero-gravity fight remains a practical effects marvel, anchored by Marion Cotillard’s haunting shadow over Cobb.',
+    spoilers: 0,
+    likes_count: 18,
+    created_at: '2010-08-03 20:25:00'
   },
   {
     id: 3,
