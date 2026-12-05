@@ -97,6 +97,7 @@ const moviesData = [
     tagline: 'Mankind was born on Earth. It was never meant to die here.',
     description: 'When Earth becomes uninhabitable in the future, a farmer and ex-NASA pilot, Joseph Cooper, is tasked to pilot a spacecraft, along with a team of researchers, to find a new planet for humans.',
     release_year: 2014,
+    release_date: '2014-11-07',
     duration: 169,
     director: 'Christopher Nolan',
     cast: 'Matthew McConaughey, Anne Hathaway, Jessica Chastain, Michael Caine',
@@ -396,7 +397,18 @@ const sampleReviews = [
     title: 'Emotional, cosmic, and profoundly moving',
     content: 'The docking scene with Zimmer’s organ score "No Time for Caution" is one of the most heart-stopping sequences ever put to film. It combines theoretical physics with the raw human condition.',
     spoilers: 0,
-    likes: 38
+    likes: 38,
+    created_at: '2014-11-12 15:30:00'
+  },
+  {
+    movieIndex: 4, // Interstellar
+    userIndex: 3,
+    rating: 4.8,
+    title: 'Relativity and parental grief woven across black holes',
+    content: 'Hoyte van Hoytema’s 70mm space sequences and Anne Hathaway’s quiet speeches give Interstellar an immortal soul.',
+    spoilers: 0,
+    likes: 26,
+    created_at: '2014-11-28 20:40:00'
   },
   {
     movieIndex: 5, // Whiplash

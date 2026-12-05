@@ -84,6 +84,7 @@ export const initialMovies = [
     tagline: 'Mankind was born on Earth. It was never meant to die here.',
     description: 'When Earth becomes uninhabitable in the future, a farmer and ex-NASA pilot, Joseph Cooper, is tasked to pilot a spacecraft, along with a team of researchers, to find a new planet for humans.',
     release_year: 2014,
+    release_date: '2014-11-07',
     duration: 169,
     director: 'Christopher Nolan',
     cast: ['Matthew McConaughey', 'Anne Hathaway', 'Jessica Chastain', 'Michael Caine'],
@@ -92,8 +93,8 @@ export const initialMovies = [
     backdrop_url: 'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=zSWdZVtXT7E',
     avg_rating: 4.9,
-    total_reviews: 1,
-    created_at: '2024-01-05 00:00:00',
+    total_reviews: 2,
+    created_at: '2014-11-07 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -490,7 +491,20 @@ export const initialReviews = [
     content: 'The docking scene with Zimmer’s organ score "No Time for Caution" is one of the most heart-stopping sequences ever put to film. It combines theoretical physics with the raw human condition.',
     spoilers: 0,
     likes_count: 38,
-    created_at: '2024-02-02 15:30:00'
+    created_at: '2014-11-12 15:30:00'
+  },
+  {
+    id: 108,
+    movie_id: 5,
+    user_id: 4,
+    username: 'elena_rodriguez',
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Relativity and parental grief woven across black holes',
+    content: 'Hoyte van Hoytema’s 70mm space sequences and Anne Hathaway’s quiet speeches give Interstellar an immortal soul.',
+    spoilers: 0,
+    likes_count: 26,
+    created_at: '2014-11-28 20:40:00'
   },
   {
     id: 3,
