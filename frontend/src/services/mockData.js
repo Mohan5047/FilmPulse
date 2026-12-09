@@ -408,6 +408,25 @@ export const initialMovies = [
     total_reviews: 2,
     created_at: '2025-04-18 00:00:00',
     is_in_watchlist: false
+  },
+  {
+    id: 22,
+    title: 'Mission: Impossible – The Final Reckoning',
+    tagline: 'Our lives are the sum of our choices.',
+    description: 'Ethan Hunt and his IMF team race against time across land, sea, and sky to stop the rogue AI known as the Entity from triggering global catastrophe.',
+    release_year: 2025,
+    release_date: '2025-05-23',
+    duration: 169,
+    director: 'Christopher McQuarrie',
+    cast: ['Tom Cruise', 'Hayley Atwell', 'Ving Rhames', 'Simon Pegg', 'Angela Bassett'],
+    genres: ['Action', 'Thriller', 'Adventure'],
+    poster_url: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=fsQgc9pCyDU',
+    avg_rating: 4.6,
+    total_reviews: 2,
+    created_at: '2025-05-23 00:00:00',
+    is_in_watchlist: false
   }
 ];
 
@@ -957,5 +976,31 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 24,
     created_at: '2025-05-03 18:40:00'
+  },
+  {
+    id: 138,
+    movie_id: 22,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Death-defying practical stuntwork on an operatic scale',
+    content: 'Tom Cruise’s submarine plunge and biplane finale push big-screen tension past every conceivable limit.',
+    spoilers: 0,
+    likes_count: 29,
+    created_at: '2025-05-26 19:00:00'
+  },
+  {
+    id: 139,
+    movie_id: 22,
+    user_id: 4,
+    username: 'elena_rodriguez',
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+    rating: 4.4,
+    title: 'A fittingly tense farewell to Ethan Hunt and the IMF',
+    content: 'While dense with franchise mythology, the sheer physicality of McQuarrie’s set pieces keeps every minute gripping.',
+    spoilers: 0,
+    likes_count: 18,
+    created_at: '2025-06-08 21:15:00'
   }
 ];
