@@ -321,6 +321,22 @@ const moviesData = [
     poster_url: 'https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=sY1S34973zA'
+  },
+
+  // 2025–2026 Releases & Upcoming
+  {
+    title: 'Sinners',
+    tagline: 'Dance with the devil.',
+    description: 'Trying to leave their troubled lives behind, twin brothers return to their Mississippi hometown to start again, only to discover an even greater evil waiting to welcome them back.',
+    release_year: 2025,
+    release_date: '2025-04-18',
+    duration: 137,
+    director: 'Ryan Coogler',
+    cast: 'Michael B. Jordan, Hailee Steinfeld, Miles Caton, Jack O\'Connell, Delroy Lindo',
+    genres: 'Horror, Drama, Music',
+    poster_url: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=bKGxHflevuk'
   }
 ];
 
@@ -724,6 +740,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 35,
     created_at: '1972-04-14 19:30:00'
+  },
+  {
+    movieIndex: 20, // Sinners
+    userIndex: 2,
+    rating: 5,
+    title: 'Blues, blood, and Southern Gothic soul on fire',
+    content: 'Ryan Coogler turns 1932 Mississippi into a pulsing musical-horror fever dream anchored by Michael B. Jordan’s magnetic dual performance.',
+    spoilers: 0,
+    likes: 31,
+    created_at: '2025-04-22 20:15:00'
+  },
+  {
+    movieIndex: 20, // Sinners
+    userIndex: 1,
+    rating: 4.8,
+    title: 'An unforgettable juke-joint centerpiece for the ages',
+    content: 'Ludwig Göransson’s blues guitar score weaves past and future together in one of the wildest theater experiences of 2025.',
+    spoilers: 0,
+    likes: 24,
+    created_at: '2025-05-03 18:40:00'
   }
 ];
 

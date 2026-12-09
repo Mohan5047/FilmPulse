@@ -387,6 +387,27 @@ export const initialMovies = [
     total_reviews: 2,
     created_at: '1972-03-24 00:00:00',
     is_in_watchlist: false
+  },
+
+  // 2025–2026 Releases & Upcoming
+  {
+    id: 21,
+    title: 'Sinners',
+    tagline: 'Dance with the devil.',
+    description: 'Trying to leave their troubled lives behind, twin brothers return to their Mississippi hometown to start again, only to discover an even greater evil waiting to welcome them back.',
+    release_year: 2025,
+    release_date: '2025-04-18',
+    duration: 137,
+    director: 'Ryan Coogler',
+    cast: ['Michael B. Jordan', 'Hailee Steinfeld', 'Miles Caton', 'Jack O\'Connell', 'Delroy Lindo'],
+    genres: ['Horror', 'Drama', 'Music'],
+    poster_url: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=bKGxHflevuk',
+    avg_rating: 4.9,
+    total_reviews: 2,
+    created_at: '2025-04-18 00:00:00',
+    is_in_watchlist: false
   }
 ];
 
@@ -910,5 +931,31 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 35,
     created_at: '1972-04-14 19:30:00'
+  },
+  {
+    id: 136,
+    movie_id: 21,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Blues, blood, and Southern Gothic soul on fire',
+    content: 'Ryan Coogler turns 1932 Mississippi into a pulsing musical-horror fever dream anchored by Michael B. Jordan’s magnetic dual performance.',
+    spoilers: 0,
+    likes_count: 31,
+    created_at: '2025-04-22 20:15:00'
+  },
+  {
+    id: 137,
+    movie_id: 21,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'An unforgettable juke-joint centerpiece for the ages',
+    content: 'Ludwig Göransson’s blues guitar score weaves past and future together in one of the wildest theater experiences of 2025.',
+    spoilers: 0,
+    likes_count: 24,
+    created_at: '2025-05-03 18:40:00'
   }
 ];
