@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
-import { Search, Filter, SlidersHorizontal, Loader2, RefreshCw, History, Sparkles, ArrowRight, Film } from 'lucide-react';
+import { Search, Filter, SlidersHorizontal, Loader2, RefreshCw, History, Sparkles, ArrowRight, Film, CalendarCheck, CalendarClock } from 'lucide-react';
 import HeroBanner from '../components/HeroBanner';
 import MovieCard from '../components/MovieCard';
 import { moviesAPI } from '../services/api';
@@ -205,6 +205,28 @@ export default function HomePage({ onOpenAddMovie }) {
             <Sparkles className="w-3.5 h-3.5 text-amber-400" /> 🔥 Recent Releases (2020+)
           </button>
 
+          <button
+            onClick={() => handleEraChange('released')}
+            className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${
+              selectedEra === 'released'
+                ? 'bg-emerald-500 text-black shadow-lg shadow-emerald-500/20'
+                : 'bg-slate-900 text-slate-300 border border-slate-800 hover:text-white hover:border-slate-700'
+            }`}
+          >
+            <CalendarCheck className="w-3.5 h-3.5 text-emerald-400" /> Released
+          </button>
+
+          <button
+            onClick={() => handleEraChange('upcoming')}
+            className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${
+              selectedEra === 'upcoming'
+                ? 'bg-sky-500 text-black shadow-lg shadow-sky-500/20'
+                : 'bg-slate-900 text-slate-300 border border-slate-800 hover:text-white hover:border-slate-700'
+            }`}
+          >
+            <CalendarClock className="w-3.5 h-3.5 text-sky-400" /> Upcoming
+          </button>
+
           <Link
             to="/previous-movies"
             className="ml-auto text-xs font-semibold text-amber-400 hover:text-amber-300 transition flex items-center gap-1 hidden sm:flex"
@@ -292,6 +314,10 @@ export default function HomePage({ onOpenAddMovie }) {
               ? '📼 Previous Movies & Classics'
               : selectedEra === 'recent'
               ? '🔥 Recent Releases (2020+)'
+              : selectedEra === 'released'
+              ? '✅ Released Movies'
+              : selectedEra === 'upcoming'
+              ? '🗓️ Upcoming Premieres'
               : selectedGenre !== 'All'
               ? `${selectedGenre} Movies`
               : 'Browse Catalog'}
