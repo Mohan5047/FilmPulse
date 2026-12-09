@@ -427,6 +427,25 @@ export const initialMovies = [
     total_reviews: 2,
     created_at: '2025-05-23 00:00:00',
     is_in_watchlist: false
+  },
+  {
+    id: 23,
+    title: 'Superman',
+    tagline: 'Look up.',
+    description: 'Clark Kent reconciles his Kryptonian heritage with his human upbringing as a Daily Planet reporter while confronting Lex Luthor’s schemes in a world that questions old-fashioned kindness.',
+    release_year: 2025,
+    release_date: '2025-07-11',
+    duration: 129,
+    director: 'James Gunn',
+    cast: ['David Corenswet', 'Rachel Brosnahan', 'Nicholas Hoult', 'Edi Gathegi', 'Nathan Fillion'],
+    genres: ['Action', 'Adventure', 'Sci-Fi'],
+    poster_url: 'https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=uhUht6vAsMY',
+    avg_rating: 4.6,
+    total_reviews: 2,
+    created_at: '2025-07-11 00:00:00',
+    is_in_watchlist: false
   }
 ];
 
@@ -1002,5 +1021,31 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 18,
     created_at: '2025-06-08 21:15:00'
+  },
+  {
+    id: 140,
+    movie_id: 23,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Luminous warmth, comic-book joy, and heartfelt sincerity',
+    content: 'David Corenswet embodies earnest kindness from his first flight while Rachel Brosnahan’s sharp Lois Lane keeps Metropolis grounded and alive.',
+    spoilers: 0,
+    likes_count: 33,
+    created_at: '2025-07-14 17:30:00'
+  },
+  {
+    id: 141,
+    movie_id: 23,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 4.4,
+    title: 'James Gunn restores optimism and color to the big blue boy scout',
+    content: 'Nicholas Hoult’s venomous Lex Luthor gives the bright, fast-moving reboot real dramatic bite.',
+    spoilers: 0,
+    likes_count: 22,
+    created_at: '2025-07-29 20:00:00'
   }
 ];

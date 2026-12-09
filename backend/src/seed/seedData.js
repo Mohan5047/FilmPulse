@@ -351,6 +351,20 @@ const moviesData = [
     poster_url: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1514306191717-452ec28c7814?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=fsQgc9pCyDU'
+  },
+  {
+    title: 'Superman',
+    tagline: 'Look up.',
+    description: 'Clark Kent reconciles his Kryptonian heritage with his human upbringing as a Daily Planet reporter while confronting Lex Luthor’s schemes in a world that questions old-fashioned kindness.',
+    release_year: 2025,
+    release_date: '2025-07-11',
+    duration: 129,
+    director: 'James Gunn',
+    cast: 'David Corenswet, Rachel Brosnahan, Nicholas Hoult, Edi Gathegi, Nathan Fillion',
+    genres: 'Action, Adventure, Sci-Fi',
+    poster_url: 'https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=uhUht6vAsMY'
   }
 ];
 
@@ -794,6 +808,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 18,
     created_at: '2025-06-08 21:15:00'
+  },
+  {
+    movieIndex: 22, // Superman
+    userIndex: 1,
+    rating: 4.8,
+    title: 'Luminous warmth, comic-book joy, and heartfelt sincerity',
+    content: 'David Corenswet embodies earnest kindness from his first flight while Rachel Brosnahan’s sharp Lois Lane keeps Metropolis grounded and alive.',
+    spoilers: 0,
+    likes: 33,
+    created_at: '2025-07-14 17:30:00'
+  },
+  {
+    movieIndex: 22, // Superman
+    userIndex: 2,
+    rating: 4.4,
+    title: 'James Gunn restores optimism and color to the big blue boy scout',
+    content: 'Nicholas Hoult’s venomous Lex Luthor gives the bright, fast-moving reboot real dramatic bite.',
+    spoilers: 0,
+    likes: 22,
+    created_at: '2025-07-29 20:00:00'
   }
 ];
 
