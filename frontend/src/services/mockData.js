@@ -446,6 +446,25 @@ export const initialMovies = [
     total_reviews: 2,
     created_at: '2025-07-11 00:00:00',
     is_in_watchlist: false
+  },
+  {
+    id: 24,
+    title: 'One Battle After Another',
+    tagline: 'Some fights never end.',
+    description: 'When their former nemesis resurfaces after sixteen years, a band of ex-revolutionaries reunites to rescue one of their own daughters across a volatile desert borderland.',
+    release_year: 2025,
+    release_date: '2025-09-26',
+    duration: 162,
+    director: 'Paul Thomas Anderson',
+    cast: ['Leonardo DiCaprio', 'Sean Penn', 'Benicio del Toro', 'Regina Hall', 'Teyana Taylor'],
+    genres: ['Action', 'Thriller', 'Drama'],
+    poster_url: 'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=feOQFKv2Lw4',
+    avg_rating: 4.9,
+    total_reviews: 2,
+    created_at: '2025-09-26 00:00:00',
+    is_in_watchlist: false
   }
 ];
 
@@ -1047,5 +1066,31 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 22,
     created_at: '2025-07-29 20:00:00'
+  },
+  {
+    id: 142,
+    movie_id: 24,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Propulsive political thriller with PTA’s signature eccentric pulse',
+    content: 'Leonardo DiCaprio and Sean Penn lock horns in a kinetic, darkly funny American odyssey propelled by Jonny Greenwood’s restless score.',
+    spoilers: 0,
+    likes_count: 34,
+    created_at: '2025-09-30 21:00:00'
+  },
+  {
+    id: 143,
+    movie_id: 24,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'VistaVision scale meets razor-sharp ensemble chemistry',
+    content: 'Benicio del Toro and Regina Hall bring fierce humanity to every desert chase and backroom confrontation.',
+    spoilers: 0,
+    likes_count: 25,
+    created_at: '2025-10-14 19:20:00'
   }
 ];
