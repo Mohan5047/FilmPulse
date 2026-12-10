@@ -484,6 +484,25 @@ export const initialMovies = [
     total_reviews: 2,
     created_at: '2026-03-20 00:00:00',
     is_in_watchlist: false
+  },
+  {
+    id: 26,
+    title: 'The Odyssey',
+    tagline: 'Defy the gods. Return home.',
+    description: 'Following the fall of Troy, Greek hero Odysseus braves sirens, monsters, and the wrath of Poseidon on a perilous ten-year sea voyage back to Ithaca and his wife Penelope.',
+    release_year: 2026,
+    release_date: '2026-07-17',
+    duration: 172,
+    director: 'Christopher Nolan',
+    cast: ['Matt Damon', 'Tom Holland', 'Anne Hathaway', 'Robert Pattinson', 'Zendaya'],
+    genres: ['Adventure', 'Action', 'Drama'],
+    poster_url: 'https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1509281373149-e957c6296406?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=Mzw2ttJD2qQ',
+    avg_rating: 4.9,
+    total_reviews: 2,
+    created_at: '2026-07-17 00:00:00',
+    is_in_watchlist: false
   }
 ];
 
@@ -1137,5 +1156,31 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 28,
     created_at: '2026-04-06 18:10:00'
+  },
+  {
+    id: 146,
+    movie_id: 26,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Mythic IMAX odyssey forged in Mediterranean salt and steel',
+    content: 'Christopher Nolan shoots Homer’s epic with towering practical ships, weathered storms, and Matt Damon’s haunted resolve.',
+    spoilers: 0,
+    likes_count: 39,
+    created_at: '2026-07-21 20:30:00'
+  },
+  {
+    id: 147,
+    movie_id: 26,
+    user_id: 4,
+    username: 'elena_rodriguez',
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Anne Hathaway and Tom Holland give legend a fierce beating heart',
+    content: 'Between Penelope’s quiet defiance in Ithaca and the Cyclops cavern tension, Nolan balances thunder with yearning.',
+    spoilers: 0,
+    likes_count: 27,
+    created_at: '2026-08-02 18:15:00'
   }
 ];

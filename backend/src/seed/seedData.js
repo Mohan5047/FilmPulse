@@ -393,6 +393,20 @@ const moviesData = [
     poster_url: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=m08TxIsFbtU'
+  },
+  {
+    title: 'The Odyssey',
+    tagline: 'Defy the gods. Return home.',
+    description: 'Following the fall of Troy, Greek hero Odysseus braves sirens, monsters, and the wrath of Poseidon on a perilous ten-year sea voyage back to Ithaca and his wife Penelope.',
+    release_year: 2026,
+    release_date: '2026-07-17',
+    duration: 172,
+    director: 'Christopher Nolan',
+    cast: 'Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Zendaya',
+    genres: 'Adventure, Action, Drama',
+    poster_url: 'https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1509281373149-e957c6296406?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=Mzw2ttJD2qQ'
   }
 ];
 
@@ -896,6 +910,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 28,
     created_at: '2026-04-06 18:10:00'
+  },
+  {
+    movieIndex: 25, // The Odyssey
+    userIndex: 2,
+    rating: 5,
+    title: 'Mythic IMAX odyssey forged in Mediterranean salt and steel',
+    content: 'Christopher Nolan shoots Homer’s epic with towering practical ships, weathered storms, and Matt Damon’s haunted resolve.',
+    spoilers: 0,
+    likes: 39,
+    created_at: '2026-07-21 20:30:00'
+  },
+  {
+    movieIndex: 25, // The Odyssey
+    userIndex: 3,
+    rating: 4.8,
+    title: 'Anne Hathaway and Tom Holland give legend a fierce beating heart',
+    content: 'Between Penelope’s quiet defiance in Ithaca and the Cyclops cavern tension, Nolan balances thunder with yearning.',
+    spoilers: 0,
+    likes: 27,
+    created_at: '2026-08-02 18:15:00'
   }
 ];
 
