@@ -465,6 +465,25 @@ export const initialMovies = [
     total_reviews: 2,
     created_at: '2025-09-26 00:00:00',
     is_in_watchlist: false
+  },
+  {
+    id: 25,
+    title: 'Project Hail Mary',
+    tagline: 'Save the sun. Save us all.',
+    description: 'Science teacher Ryland Grace wakes up alone on a spacecraft light-years from Earth with fragmented memories and must piece together his mission—and forge an unlikely alien alliance—to save humanity from a dying sun.',
+    release_year: 2026,
+    release_date: '2026-03-20',
+    duration: 156,
+    director: 'Phil Lord, Christopher Miller',
+    cast: ['Ryan Gosling', 'Sandra Hüller', 'James Ortiz', 'Lionel Boyce'],
+    genres: ['Sci-Fi', 'Adventure', 'Drama'],
+    poster_url: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=m08TxIsFbtU',
+    avg_rating: 4.9,
+    total_reviews: 2,
+    created_at: '2026-03-20 00:00:00',
+    is_in_watchlist: false
   }
 ];
 
@@ -1092,5 +1111,31 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 25,
     created_at: '2025-10-14 19:20:00'
+  },
+  {
+    id: 144,
+    movie_id: 25,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 5,
+    title: 'Heartfelt cosmic friendship anchored by Ryan Gosling',
+    content: 'Lord and Miller balance clever orbital problem-solving with genuine warmth as Ryland Grace’s first contact with Rocky steals every scene.',
+    spoilers: 0,
+    likes_count: 37,
+    created_at: '2026-03-24 19:30:00'
+  },
+  {
+    id: 145,
+    movie_id: 25,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Joyful hard sci-fi that turns survival science into pure spectacle',
+    content: 'Greig Fraser’s deep-space cinematography and Sandra Hüller’s sharp flashbacks make two-and-a-half hours fly by.',
+    spoilers: 0,
+    likes_count: 28,
+    created_at: '2026-04-06 18:10:00'
   }
 ];

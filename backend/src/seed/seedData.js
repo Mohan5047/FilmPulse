@@ -379,6 +379,20 @@ const moviesData = [
     poster_url: 'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=feOQFKv2Lw4'
+  },
+  {
+    title: 'Project Hail Mary',
+    tagline: 'Save the sun. Save us all.',
+    description: 'Science teacher Ryland Grace wakes up alone on a spacecraft light-years from Earth with fragmented memories and must piece together his mission—and forge an unlikely alien alliance—to save humanity from a dying sun.',
+    release_year: 2026,
+    release_date: '2026-03-20',
+    duration: 156,
+    director: 'Phil Lord, Christopher Miller',
+    cast: 'Ryan Gosling, Sandra Hüller, James Ortiz, Lionel Boyce',
+    genres: 'Sci-Fi, Adventure, Drama',
+    poster_url: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=m08TxIsFbtU'
   }
 ];
 
@@ -862,6 +876,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 25,
     created_at: '2025-10-14 19:20:00'
+  },
+  {
+    movieIndex: 24, // Project Hail Mary
+    userIndex: 0,
+    rating: 5,
+    title: 'Heartfelt cosmic friendship anchored by Ryan Gosling',
+    content: 'Lord and Miller balance clever orbital problem-solving with genuine warmth as Ryland Grace’s first contact with Rocky steals every scene.',
+    spoilers: 0,
+    likes: 37,
+    created_at: '2026-03-24 19:30:00'
+  },
+  {
+    movieIndex: 24, // Project Hail Mary
+    userIndex: 1,
+    rating: 4.8,
+    title: 'Joyful hard sci-fi that turns survival science into pure spectacle',
+    content: 'Greig Fraser’s deep-space cinematography and Sandra Hüller’s sharp flashbacks make two-and-a-half hours fly by.',
+    spoilers: 0,
+    likes: 28,
+    created_at: '2026-04-06 18:10:00'
   }
 ];
 
