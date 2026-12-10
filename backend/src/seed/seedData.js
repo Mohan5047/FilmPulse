@@ -407,6 +407,20 @@ const moviesData = [
     poster_url: 'https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1509281373149-e957c6296406?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=Mzw2ttJD2qQ'
+  },
+  {
+    title: 'Dune: Part Three',
+    tagline: 'Every empire casts a shadow.',
+    description: 'Years after ascending the Golden Lion Throne, Emperor Paul Atreides confronts escalating galactic jihad, political conspiracies on Arrakis, and the prophetic burden of Dune Messiah.',
+    release_year: 2026,
+    release_date: '2026-12-18',
+    duration: 165,
+    director: 'Denis Villeneuve',
+    cast: 'Timothée Chalamet, Zendaya, Florence Pugh, Anya Taylor-Joy, Jason Momoa',
+    genres: 'Sci-Fi, Adventure, Drama',
+    poster_url: 'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=Way9Dexny3w'
   }
 ];
 
