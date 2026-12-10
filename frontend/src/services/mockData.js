@@ -522,6 +522,25 @@ export const initialMovies = [
     total_reviews: 0,
     created_at: '2026-12-10 00:00:00',
     is_in_watchlist: false
+  },
+  {
+    id: 28,
+    title: 'Avengers: Doomsday',
+    tagline: 'Doom arrives.',
+    description: 'As the multiverse fractures across colliding timelines, Earth’s mightiest heroes and new alliances must unite against Doctor Victor von Doom before all reality collapses.',
+    release_year: 2026,
+    release_date: '2026-12-18',
+    duration: 160,
+    director: 'Anthony Russo, Joe Russo',
+    cast: ['Robert Downey Jr.', 'Pedro Pascal', 'Vanessa Kirby', 'Joseph Quinn', 'Chris Hemsworth'],
+    genres: ['Action', 'Sci-Fi', 'Adventure'],
+    poster_url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=TcMBFSGVi1c',
+    avg_rating: 0,
+    total_reviews: 0,
+    created_at: '2026-12-10 00:00:00',
+    is_in_watchlist: false
   }
 ];
 
