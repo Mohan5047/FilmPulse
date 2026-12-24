@@ -530,16 +530,16 @@ export const initialMovies = [
     description: 'As the multiverse fractures across colliding timelines, Earth’s mightiest heroes and new alliances must unite against Doctor Victor von Doom before all reality collapses.',
     release_year: 2026,
     release_date: '2026-12-18',
-    duration: 160,
+    duration: 150,
     director: 'Anthony Russo, Joe Russo',
     cast: ['Robert Downey Jr.', 'Pedro Pascal', 'Vanessa Kirby', 'Joseph Quinn', 'Chris Hemsworth'],
     genres: ['Action', 'Sci-Fi', 'Adventure'],
     poster_url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=TcMBFSGVi1c',
-    avg_rating: 0,
-    total_reviews: 0,
-    created_at: '2026-12-10 00:00:00',
+    avg_rating: 3,
+    total_reviews: 2,
+    created_at: '2026-12-18 00:00:00',
     is_in_watchlist: false
   }
 ];
@@ -1246,5 +1246,31 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 21,
     created_at: '2026-12-22 18:40:00'
+  },
+  {
+    id: 150,
+    movie_id: 28,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 3.5,
+    title: 'Spectacular multiverse collisions powered by Robert Downey Jr.’s Doom',
+    content: 'The early Fox X-Men and Fantastic Four crossovers deliver genuine theater jolts, anchored by Downey’s theatrical villainy.',
+    spoilers: 0,
+    likes_count: 26,
+    created_at: '2026-12-19 22:00:00'
+  },
+  {
+    id: 151,
+    movie_id: 28,
+    user_id: 4,
+    username: 'elena_rodriguez',
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+    rating: 2.5,
+    title: 'Crowded nostalgia leaves too many heroes fighting for scraps of plot',
+    content: 'Despite strong opening momentum, exposition-heavy multiverse jumps bury cohesive character arcs across its 150-minute runtime.',
+    spoilers: 0,
+    likes_count: 19,
+    created_at: '2026-12-23 19:10:00'
   }
 ];

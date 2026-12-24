@@ -428,7 +428,7 @@ const moviesData = [
     description: 'As the multiverse fractures across colliding timelines, Earth’s mightiest heroes and new alliances must unite against Doctor Victor von Doom before all reality collapses.',
     release_year: 2026,
     release_date: '2026-12-18',
-    duration: 160,
+    duration: 150,
     director: 'Anthony Russo, Joe Russo',
     cast: 'Robert Downey Jr., Pedro Pascal, Vanessa Kirby, Joseph Quinn, Chris Hemsworth',
     genres: 'Action, Sci-Fi, Adventure',
@@ -978,6 +978,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 21,
     created_at: '2026-12-22 18:40:00'
+  },
+  {
+    movieIndex: 27, // Avengers: Doomsday
+    userIndex: 0,
+    rating: 3.5,
+    title: 'Spectacular multiverse collisions powered by Robert Downey Jr.’s Doom',
+    content: 'The early Fox X-Men and Fantastic Four crossovers deliver genuine theater jolts, anchored by Downey’s theatrical villainy.',
+    spoilers: 0,
+    likes: 26,
+    created_at: '2026-12-19 22:00:00'
+  },
+  {
+    movieIndex: 27, // Avengers: Doomsday
+    userIndex: 3,
+    rating: 2.5,
+    title: 'Crowded nostalgia leaves too many heroes fighting for scraps of plot',
+    content: 'Despite strong opening momentum, exposition-heavy multiverse jumps bury cohesive character arcs across its 150-minute runtime.',
+    spoilers: 0,
+    likes: 19,
+    created_at: '2026-12-23 19:10:00'
   }
 ];
 
