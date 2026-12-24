@@ -598,6 +598,25 @@ export const initialMovies = [
     total_reviews: 2,
     created_at: '2026-06-19 00:00:00',
     is_in_watchlist: false
+  },
+  {
+    id: 32,
+    title: 'Spider-Man: Brand New Day',
+    tagline: 'Every shadow in New York knows his mask, not his name.',
+    description: 'Now completely anonymous after the world forgot Peter Parker, Spider-Man navigates gritty street-level threats across Manhattan alongside new allies and volatile vigilantes.',
+    release_year: 2026,
+    release_date: '2026-07-31',
+    duration: 145,
+    director: 'Destin Daniel Cretton',
+    cast: ['Tom Holland', 'Zendaya', 'Sadie Sink', 'Jacob Batalon', 'Jon Bernthal', 'Florence Pugh', 'Mark Ruffalo'],
+    genres: ['Action', 'Adventure', 'Sci-Fi'],
+    poster_url: 'https://images.unsplash.com/photo-1635805737707-575885ab0820?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=JfVOs4VSpmA',
+    avg_rating: 4.7,
+    total_reviews: 2,
+    created_at: '2026-07-31 00:00:00',
+    is_in_watchlist: false
   }
 ];
 
@@ -1407,5 +1426,31 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 23,
     created_at: '2026-07-02 14:20:00'
+  },
+  {
+    id: 158,
+    movie_id: 32,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 4.8,
+    title: 'Street-level web-swinging brilliance with bruising emotional weight',
+    content: 'Destin Daniel Cretton grounds Tom Holland’s lonely Peter Parker in tactile rooftop choreography alongside Jon Bernthal’s fierce Punisher.',
+    spoilers: 0,
+    likes_count: 38,
+    created_at: '2026-08-04 20:00:00'
+  },
+  {
+    id: 159,
+    movie_id: 32,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 4.6,
+    title: 'Fresh New York energy anchored by Tom Holland and Sadie Sink',
+    content: 'Returning Peter to street-level heroics restores sharp stakes, kinetic action, and real heart.',
+    spoilers: 0,
+    likes_count: 29,
+    created_at: '2026-08-18 19:15:00'
   }
 ];

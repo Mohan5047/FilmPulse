@@ -477,6 +477,20 @@ const moviesData = [
     poster_url: 'https://images.unsplash.com/photo-1578632767115-351597cf2477?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=vC7C6t2lD6Q'
+  },
+  {
+    title: 'Spider-Man: Brand New Day',
+    tagline: 'Every shadow in New York knows his mask, not his name.',
+    description: 'Now completely anonymous after the world forgot Peter Parker, Spider-Man navigates gritty street-level threats across Manhattan alongside new allies and volatile vigilantes.',
+    release_year: 2026,
+    release_date: '2026-07-31',
+    duration: 145,
+    director: 'Destin Daniel Cretton',
+    cast: 'Tom Holland, Zendaya, Sadie Sink, Jacob Batalon, Jon Bernthal, Florence Pugh, Mark Ruffalo',
+    genres: 'Action, Adventure, Sci-Fi',
+    poster_url: 'https://images.unsplash.com/photo-1635805737707-575885ab0820?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=JfVOs4VSpmA'
   }
 ];
 
@@ -1100,6 +1114,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 23,
     created_at: '2026-07-02 14:20:00'
+  },
+  {
+    movieIndex: 31, // Spider-Man: Brand New Day
+    userIndex: 2,
+    rating: 4.8,
+    title: 'Street-level web-swinging brilliance with bruising emotional weight',
+    content: 'Destin Daniel Cretton grounds Tom Holland’s lonely Peter Parker in tactile rooftop choreography alongside Jon Bernthal’s fierce Punisher.',
+    spoilers: 0,
+    likes: 38,
+    created_at: '2026-08-04 20:00:00'
+  },
+  {
+    movieIndex: 31, // Spider-Man: Brand New Day
+    userIndex: 0,
+    rating: 4.6,
+    title: 'Fresh New York energy anchored by Tom Holland and Sadie Sink',
+    content: 'Returning Peter to street-level heroics restores sharp stakes, kinetic action, and real heart.',
+    spoilers: 0,
+    likes: 29,
+    created_at: '2026-08-18 19:15:00'
   }
 ];
 
