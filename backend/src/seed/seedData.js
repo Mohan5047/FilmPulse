@@ -414,7 +414,7 @@ const moviesData = [
     description: 'Years after ascending the Golden Lion Throne, Emperor Paul Atreides confronts escalating galactic jihad, political conspiracies on Arrakis, and the prophetic burden of Dune Messiah.',
     release_year: 2026,
     release_date: '2026-12-18',
-    duration: 165,
+    duration: 150,
     director: 'Denis Villeneuve',
     cast: 'Timothée Chalamet, Zendaya, Florence Pugh, Anya Taylor-Joy, Jason Momoa',
     genres: 'Sci-Fi, Adventure, Drama',
@@ -958,6 +958,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 27,
     created_at: '2026-08-02 18:15:00'
+  },
+  {
+    movieIndex: 26, // Dune: Part Three
+    userIndex: 2,
+    rating: 4.5,
+    title: 'Linus Sandgren’s desert lenses and Zimmer’s score cast a tragic spell',
+    content: 'Timothée Chalamet and Anya Taylor-Joy bring chilly prophetic weight to Emperor Paul’s final reckoning on Arrakis.',
+    spoilers: 0,
+    likes: 32,
+    created_at: '2026-12-19 20:15:00'
+  },
+  {
+    movieIndex: 26, // Dune: Part Three
+    userIndex: 1,
+    rating: 4.3,
+    title: 'Visually operatic, even when Dune Messiah’s political leaps move fast',
+    content: 'At 150 minutes, the shortest entry packs dense palace intrigue while preserving the trilogy’s hypnotic sensory scale.',
+    spoilers: 0,
+    likes: 21,
+    created_at: '2026-12-22 18:40:00'
   }
 ];
 

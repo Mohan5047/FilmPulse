@@ -511,16 +511,16 @@ export const initialMovies = [
     description: 'Years after ascending the Golden Lion Throne, Emperor Paul Atreides confronts escalating galactic jihad, political conspiracies on Arrakis, and the prophetic burden of Dune Messiah.',
     release_year: 2026,
     release_date: '2026-12-18',
-    duration: 165,
+    duration: 150,
     director: 'Denis Villeneuve',
     cast: ['Timothée Chalamet', 'Zendaya', 'Florence Pugh', 'Anya Taylor-Joy', 'Jason Momoa'],
     genres: ['Sci-Fi', 'Adventure', 'Drama'],
     poster_url: 'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=Way9Dexny3w',
-    avg_rating: 0,
-    total_reviews: 0,
-    created_at: '2026-12-10 00:00:00',
+    avg_rating: 4.4,
+    total_reviews: 2,
+    created_at: '2026-12-18 00:00:00',
     is_in_watchlist: false
   },
   {
@@ -1220,5 +1220,31 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 27,
     created_at: '2026-08-02 18:15:00'
+  },
+  {
+    id: 148,
+    movie_id: 27,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 4.5,
+    title: 'Linus Sandgren’s desert lenses and Zimmer’s score cast a tragic spell',
+    content: 'Timothée Chalamet and Anya Taylor-Joy bring chilly prophetic weight to Emperor Paul’s final reckoning on Arrakis.',
+    spoilers: 0,
+    likes_count: 32,
+    created_at: '2026-12-19 20:15:00'
+  },
+  {
+    id: 149,
+    movie_id: 27,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 4.3,
+    title: 'Visually operatic, even when Dune Messiah’s political leaps move fast',
+    content: 'At 150 minutes, the shortest entry packs dense palace intrigue while preserving the trilogy’s hypnotic sensory scale.',
+    spoilers: 0,
+    likes_count: 21,
+    created_at: '2026-12-22 18:40:00'
   }
 ];
