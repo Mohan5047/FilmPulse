@@ -579,6 +579,25 @@ export const initialMovies = [
     total_reviews: 2,
     created_at: '2026-05-22 00:00:00',
     is_in_watchlist: false
+  },
+  {
+    id: 31,
+    title: 'Toy Story 5',
+    tagline: 'Playtime meets the screen age.',
+    description: 'Woody, Buzz Lightyear, Jessie, and the gang face their biggest challenge yet when a sleek high-tech smart tablet captures Bonnie’s attention, testing what playtime means in the digital era.',
+    release_year: 2026,
+    release_date: '2026-06-19',
+    duration: 102,
+    director: 'Andrew Stanton, Kenna Harris',
+    cast: ['Tom Hanks', 'Tim Allen', 'Joan Cusack', 'Greta Lee', 'Conan O\'Brien'],
+    genres: ['Animation', 'Adventure', 'Comedy'],
+    poster_url: 'https://images.unsplash.com/photo-1578632767115-351597cf2477?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=vC7C6t2lD6Q',
+    avg_rating: 4.5,
+    total_reviews: 2,
+    created_at: '2026-06-19 00:00:00',
+    is_in_watchlist: false
   }
 ];
 
@@ -1362,5 +1381,31 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 20,
     created_at: '2026-06-05 20:10:00'
+  },
+  {
+    id: 156,
+    movie_id: 31,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 4.6,
+    title: 'Witty Pixar warmth meets modern screen-time anxiety',
+    content: 'Andrew Stanton reunites Woody, Buzz, and Jessie against a sleek tablet menace with sharp humor and genuine emotional payoff.',
+    spoilers: 0,
+    likes_count: 31,
+    created_at: '2026-06-23 16:40:00'
+  },
+  {
+    id: 157,
+    movie_id: 31,
+    user_id: 4,
+    username: 'elena_rodriguez',
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+    rating: 4.4,
+    title: 'Conan O’Brien’s Smarty Pants steals every room-temperature laugh',
+    content: 'Playful, brisk, and surprisingly tender, proving classic playtime imagination still holds magic.',
+    spoilers: 0,
+    likes_count: 23,
+    created_at: '2026-07-02 14:20:00'
   }
 ];

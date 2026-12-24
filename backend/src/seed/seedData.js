@@ -463,6 +463,20 @@ const moviesData = [
     poster_url: 'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=aOC8E8z_ifw'
+  },
+  {
+    title: 'Toy Story 5',
+    tagline: 'Playtime meets the screen age.',
+    description: 'Woody, Buzz Lightyear, Jessie, and the gang face their biggest challenge yet when a sleek high-tech smart tablet captures Bonnie’s attention, testing what playtime means in the digital era.',
+    release_year: 2026,
+    release_date: '2026-06-19',
+    duration: 102,
+    director: 'Andrew Stanton, Kenna Harris',
+    cast: 'Tom Hanks, Tim Allen, Joan Cusack, Greta Lee, Conan O\'Brien',
+    genres: 'Animation, Adventure, Comedy',
+    poster_url: 'https://images.unsplash.com/photo-1578632767115-351597cf2477?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=vC7C6t2lD6Q'
   }
 ];
 
@@ -1066,6 +1080,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 20,
     created_at: '2026-06-05 20:10:00'
+  },
+  {
+    movieIndex: 30, // Toy Story 5
+    userIndex: 1,
+    rating: 4.6,
+    title: 'Witty Pixar warmth meets modern screen-time anxiety',
+    content: 'Andrew Stanton reunites Woody, Buzz, and Jessie against a sleek tablet menace with sharp humor and genuine emotional payoff.',
+    spoilers: 0,
+    likes: 31,
+    created_at: '2026-06-23 16:40:00'
+  },
+  {
+    movieIndex: 30, // Toy Story 5
+    userIndex: 3,
+    rating: 4.4,
+    title: 'Conan O’Brien’s Smarty Pants steals every room-temperature laugh',
+    content: 'Playful, brisk, and surprisingly tender, proving classic playtime imagination still holds magic.',
+    spoilers: 0,
+    likes: 23,
+    created_at: '2026-07-02 14:20:00'
   }
 ];
 
