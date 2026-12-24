@@ -560,6 +560,25 @@ export const initialMovies = [
     total_reviews: 2,
     created_at: '2026-04-24 00:00:00',
     is_in_watchlist: false
+  },
+  {
+    id: 30,
+    title: 'Star Wars: The Mandalorian and Grogu',
+    tagline: 'A new quest across the Outer Rim.',
+    description: 'Mandalorian bounty hunter Din Djarin and his Force-sensitive apprentice Grogu embark on a high-stakes New Republic mission against lingering Imperial warlords across the galaxy.',
+    release_year: 2026,
+    release_date: '2026-05-22',
+    duration: 132,
+    director: 'Jon Favreau',
+    cast: ['Pedro Pascal', 'Jeremy Allen White', 'Sigourney Weaver', 'Jonny Coyne'],
+    genres: ['Sci-Fi', 'Adventure', 'Action'],
+    poster_url: 'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=aOC8E8z_ifw',
+    avg_rating: 4,
+    total_reviews: 2,
+    created_at: '2026-05-22 00:00:00',
+    is_in_watchlist: false
   }
 ];
 
@@ -1317,5 +1336,31 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 17,
     created_at: '2026-05-10 17:30:00'
+  },
+  {
+    id: 154,
+    movie_id: 30,
+    user_id: 1,
+    username: 'cinephile',
+    avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+    rating: 4.2,
+    title: 'Old-school Star Wars pulp adventure back on the big screen',
+    content: 'Pedro Pascal and Grogu shine in breezy practical-creature dogfights, buoyed by Ludwig Göransson’s rousing big-screen brass.',
+    spoilers: 0,
+    likes_count: 28,
+    created_at: '2026-05-25 18:30:00'
+  },
+  {
+    id: 155,
+    movie_id: 30,
+    user_id: 3,
+    username: 'alex_critic',
+    avatar: 'https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=150&auto=format&fit=crop&q=80',
+    rating: 3.8,
+    title: 'Warm father-and-foundling charm carries a brisk galactic mission',
+    content: 'While the stakes feel modestly scaled, Sigourney Weaver and crisp pacing deliver a crowd-pleasing theatrical ride.',
+    spoilers: 0,
+    likes_count: 20,
+    created_at: '2026-06-05 20:10:00'
   }
 ];

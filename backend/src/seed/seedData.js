@@ -449,6 +449,20 @@ const moviesData = [
     poster_url: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=5r44k4vX7sI'
+  },
+  {
+    title: 'Star Wars: The Mandalorian and Grogu',
+    tagline: 'A new quest across the Outer Rim.',
+    description: 'Mandalorian bounty hunter Din Djarin and his Force-sensitive apprentice Grogu embark on a high-stakes New Republic mission against lingering Imperial warlords across the galaxy.',
+    release_year: 2026,
+    release_date: '2026-05-22',
+    duration: 132,
+    director: 'Jon Favreau',
+    cast: 'Pedro Pascal, Jeremy Allen White, Sigourney Weaver, Jonny Coyne',
+    genres: 'Sci-Fi, Adventure, Action',
+    poster_url: 'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=aOC8E8z_ifw'
   }
 ];
 
@@ -1032,6 +1046,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 17,
     created_at: '2026-05-10 17:30:00'
+  },
+  {
+    movieIndex: 29, // The Mandalorian and Grogu
+    userIndex: 0,
+    rating: 4.2,
+    title: 'Old-school Star Wars pulp adventure back on the big screen',
+    content: 'Pedro Pascal and Grogu shine in breezy practical-creature dogfights, buoyed by Ludwig Göransson’s rousing big-screen brass.',
+    spoilers: 0,
+    likes: 28,
+    created_at: '2026-05-25 18:30:00'
+  },
+  {
+    movieIndex: 29, // The Mandalorian and Grogu
+    userIndex: 2,
+    rating: 3.8,
+    title: 'Warm father-and-foundling charm carries a brisk galactic mission',
+    content: 'While the stakes feel modestly scaled, Sigourney Weaver and crisp pacing deliver a crowd-pleasing theatrical ride.',
+    spoilers: 0,
+    likes: 20,
+    created_at: '2026-06-05 20:10:00'
   }
 ];
 
