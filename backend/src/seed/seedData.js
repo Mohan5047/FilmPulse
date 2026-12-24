@@ -435,6 +435,20 @@ const moviesData = [
     poster_url: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&auto=format&fit=crop&q=80',
     backdrop_url: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&auto=format&fit=crop&q=80',
     trailer_url: 'https://www.youtube.com/watch?v=TcMBFSGVi1c'
+  },
+  {
+    title: 'Michael',
+    tagline: 'The story behind the music.',
+    description: 'An intimate cinematic portrait tracing the life, groundbreaking choreography, and global musical legacy of Michael Jackson from the Jackson 5 years to solo superstardom.',
+    release_year: 2026,
+    release_date: '2026-04-24',
+    duration: 127,
+    director: 'Antoine Fuqua',
+    cast: 'Jaafar Jackson, Juliano Valdi, Nia Long, Laura Harrier, Miles Teller, Colman Domingo',
+    genres: 'Biography, Drama, Music',
+    poster_url: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=5r44k4vX7sI'
   }
 ];
 
@@ -998,6 +1012,26 @@ const sampleReviews = [
     spoilers: 0,
     likes: 19,
     created_at: '2026-12-23 19:10:00'
+  },
+  {
+    movieIndex: 28, // Michael
+    userIndex: 1,
+    rating: 4.2,
+    title: 'Electric concert choreography anchors a glossy musical biopic',
+    content: 'Jaafar Jackson captures iconic stage poise and vocal cadence, while Colman Domingo commands every scene as Joe Jackson.',
+    spoilers: 0,
+    likes: 24,
+    created_at: '2026-04-28 19:45:00'
+  },
+  {
+    movieIndex: 28, // Michael
+    userIndex: 3,
+    rating: 3.8,
+    title: 'Soaring Motown and Thriller soundscapes outshine safe framing',
+    content: 'The musical recreations dazzle in surround sound, even when the biographical script smooths over sharper tensions.',
+    spoilers: 0,
+    likes: 17,
+    created_at: '2026-05-10 17:30:00'
   }
 ];
 

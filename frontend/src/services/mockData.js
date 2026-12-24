@@ -541,6 +541,25 @@ export const initialMovies = [
     total_reviews: 2,
     created_at: '2026-12-18 00:00:00',
     is_in_watchlist: false
+  },
+  {
+    id: 29,
+    title: 'Michael',
+    tagline: 'The story behind the music.',
+    description: 'An intimate cinematic portrait tracing the life, groundbreaking choreography, and global musical legacy of Michael Jackson from the Jackson 5 years to solo superstardom.',
+    release_year: 2026,
+    release_date: '2026-04-24',
+    duration: 127,
+    director: 'Antoine Fuqua',
+    cast: ['Jaafar Jackson', 'Juliano Valdi', 'Nia Long', 'Laura Harrier', 'Miles Teller', 'Colman Domingo'],
+    genres: ['Biography', 'Drama', 'Music'],
+    poster_url: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600&auto=format&fit=crop&q=80',
+    backdrop_url: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1200&auto=format&fit=crop&q=80',
+    trailer_url: 'https://www.youtube.com/watch?v=5r44k4vX7sI',
+    avg_rating: 4,
+    total_reviews: 2,
+    created_at: '2026-04-24 00:00:00',
+    is_in_watchlist: false
   }
 ];
 
@@ -1272,5 +1291,31 @@ export const initialReviews = [
     spoilers: 0,
     likes_count: 19,
     created_at: '2026-12-23 19:10:00'
+  },
+  {
+    id: 152,
+    movie_id: 29,
+    user_id: 2,
+    username: 'sarah_watches',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80',
+    rating: 4.2,
+    title: 'Electric concert choreography anchors a glossy musical biopic',
+    content: 'Jaafar Jackson captures iconic stage poise and vocal cadence, while Colman Domingo commands every scene as Joe Jackson.',
+    spoilers: 0,
+    likes_count: 24,
+    created_at: '2026-04-28 19:45:00'
+  },
+  {
+    id: 153,
+    movie_id: 29,
+    user_id: 4,
+    username: 'elena_rodriguez',
+    avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+    rating: 3.8,
+    title: 'Soaring Motown and Thriller soundscapes outshine safe framing',
+    content: 'The musical recreations dazzle in surround sound, even when the biographical script smooths over sharper tensions.',
+    spoilers: 0,
+    likes_count: 17,
+    created_at: '2026-05-10 17:30:00'
   }
 ];
